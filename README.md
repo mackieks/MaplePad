@@ -47,7 +47,7 @@ Full documentation on [**https://maplep.ad**](https://maplep.ad)!
 - **Robust Menu**
   - OLED configuration menu with button tester, calibration, deadzone adjustment, etc.
   - Access the menu at any time in-game via a configurable button combo
-- **MaplePad VMU Manager (PC)**
+- **[MaplePad VMU Manager](https://github.com/mackieks/MaplePad-VMU-Manager/releases) (PC)**
   - Connects over USB to MaplePad VMU Manager on Windows, allowing save file import/export, icon import/export, icon and color editing, Real Mode, etc.
 - **Advanced Stuff**
   - Granular stick and trigger shaping & response curves via [Pickaxes](https://github.com/loopj/pickaxes)
