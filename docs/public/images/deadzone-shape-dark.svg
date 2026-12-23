@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="326" viewBox="0 42 680 326" role="img" aria-label="Axial and radial deadzone regions">
+<title>Axial and radial deadzones compared</title>
+<desc>Two stick space squares side by side. The axial square shows inner and outer deadzones as full length bands; the radial square shows them as a centre disc and an outer annulus. A shared legend sits below.</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .caption { font-size: 12px; font-weight: 500; fill: #F1EFE8; }
+  .label { font-size: 12px; font-weight: 400; fill: #C2C0B6; }
+  .panel { fill: none; stroke: #6B6A65; stroke-width: 0.5; }
+  .hair  { fill: none; stroke: #B4B2A9; stroke-width: 0.75; stroke-dasharray: 4 4; opacity: 0.75; }
+  .inner { fill: #F5C4B3; opacity: 0.58; }
+  .outer { fill: #9FE1CB; opacity: 0.58; }
+  .ring  { fill: none; stroke: #9FE1CB; stroke-width: 12; opacity: 0.58; }
+  .key-i { fill: #F5C4B3; opacity: 0.85; }
+  .key-o { fill: #9FE1CB; opacity: 0.85; }
+</style>
+
+<rect class="panel" x="70" y="54" width="240" height="240" rx="4"/>
+<rect class="inner" x="178" y="54" width="24" height="240"/>
+<rect class="inner" x="70" y="162" width="240" height="24"/>
+<rect class="outer" x="70" y="54" width="12" height="240"/>
+<rect class="outer" x="298" y="54" width="12" height="240"/>
+<rect class="outer" x="70" y="54" width="240" height="12"/>
+<rect class="outer" x="70" y="282" width="240" height="12"/>
+<circle class="hair" cx="190" cy="174" r="120"/>
+
+<rect class="panel" x="370" y="54" width="240" height="240" rx="4"/>
+<circle class="inner" cx="490" cy="174" r="12"/>
+<circle class="ring" cx="490" cy="174" r="114"/>
+<circle class="hair" cx="490" cy="174" r="120"/>
+
+<text class="caption" x="190" y="322" text-anchor="middle">shape = axial</text>
+<text class="caption" x="490" y="322" text-anchor="middle">shape = radial</text>
+
+<rect class="key-i" x="138" y="343" width="11" height="11"/>
+<text class="label" x="155" y="352">Inner deadzone</text>
+<rect class="key-o" x="281" y="343" width="11" height="11"/>
+<text class="label" x="298" y="352">Outer deadzone</text>
+<line class="hair" x1="424" y1="348" x2="438" y2="348"/>
+<text class="label" x="444" y="352">Max deflection</text>
+</svg>

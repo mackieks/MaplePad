@@ -1,0 +1,3 @@
+# generated assets keep their tool-made layout
+src/vmu/bios_icons.h
+src/display/font.c

@@ -1,0 +1,1581 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1060"
+   height="1130"
+   viewBox="-150 -5 530 565"
+   role="img"
+   aria-labelledby="board-title board-description"
+   version="1.1"
+   id="svg118"
+   sodipodi:docname="pico1-hkt-7700-pinout.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview118"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.0946903"
+     inkscape:cx="499.68472"
+     inkscape:cy="489.17947"
+     inkscape:window-width="1920"
+     inkscape:window-height="1177"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="pinout-gp6" />
+  <title
+     id="board-title">MaplePad Pico 1 — HKT-7700 pinout</title>
+  <desc
+     id="board-description">MaplePad HKT-7700 pinout. Top-right power and control pads follow the annotated board photo: VBUS, VIN, GND, EN, 3V3, GND, RUN. +5V input connects to VIN; RESET connects to RUN. GPIO24 I2C SDA and GPIO25 I2C SCL are shared by the RTC and I2C display.</desc>
+  <defs
+     id="defs20">
+    <style
+       id="style1">
+      .pcb { fill: #832A6C; }
+      .chip { fill: #101417; }
+      .metal { fill: #aeb8c1; }
+      .silk { fill: #f1f3f0; }
+      .gold { fill: #c9ad6a; }
+      .label { fill: #f1f3f0; font-family: 'AvantGarde LT Book', sans-serif; font-size: 11px; font-weight: bold; }
+    
+      .pinout-label { font-family: 'AvantGarde LT Book', sans-serif; font-size: 10px; font-weight: bold; text-anchor: middle; dominant-baseline: central; }
+      .pinout-connector { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+    </style>
+    <path
+       id="round-pad"
+       class="gold"
+       fill-rule="evenodd"
+       d="M -8.3 0 a 8.3 8.3 0 1 0 16.6 0 a 8.3 8.3 0 1 0 -16.6 0 Z M -5.2 0 a 5.2 5.2 0 1 0 10.4 0 a 5.2 5.2 0 1 0 -10.4 0 Z" />
+    <path
+       id="square-pad"
+       class="gold"
+       fill-rule="evenodd"
+       d="M -8.3 -8.3 H 8.3 V 8.3 H -8.3 Z M -5.2 0 a 5.2 5.2 0 1 0 10.4 0 a 5.2 5.2 0 1 0 -10.4 0 Z" />
+    <g
+       id="capacitor">
+      <rect
+         class="metal"
+         x="-12"
+         y="-5"
+         width="24"
+         height="10"
+         rx="1"
+         id="rect1" />
+      <rect
+         class="gold"
+         x="-7"
+         y="-5"
+         width="14"
+         height="10"
+         id="rect2" />
+    </g>
+    <g
+       id="resistor">
+      <rect
+         class="metal"
+         x="-6"
+         y="-2.5"
+         width="12"
+         height="5"
+         rx="0.6"
+         id="rect3" />
+      <rect
+         class="chip"
+         x="-3.5"
+         y="-2.5"
+         width="7"
+         height="5"
+         id="rect4" />
+    </g>
+    <g
+       id="small-capacitor">
+      <rect
+         class="metal"
+         x="-6"
+         y="-2.5"
+         width="12"
+         height="5"
+         rx="0.6"
+         id="rect5" />
+      <rect
+         class="gold"
+         x="-3.5"
+         y="-2.5"
+         width="7"
+         height="5"
+         id="rect6" />
+    </g>
+    <g
+       id="qfn-edge"
+       class="metal">
+      <rect
+         x="4"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect7" />
+      <rect
+         x="8.5"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect8" />
+      <rect
+         x="13"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect9" />
+      <rect
+         x="17.5"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect10" />
+      <rect
+         x="22"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect11" />
+      <rect
+         x="26.5"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect12" />
+      <rect
+         x="31"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect13" />
+      <rect
+         x="35.5"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect14" />
+      <rect
+         x="40"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect15" />
+      <rect
+         x="44.5"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect16" />
+      <rect
+         x="49"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect17" />
+      <rect
+         x="53.5"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect18" />
+      <rect
+         x="58"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect19" />
+      <rect
+         x="62.5"
+         y="-4"
+         width="2.6"
+         height="6"
+         rx="0.5"
+         id="rect20" />
+    </g>
+  </defs>
+  <!-- the compound board path leaves all header holes genuinely transparent -->
+  <g
+     id="board"
+     inkscape:groupmode="layer"
+     inkscape:label="PCB">
+    <path
+       class="pcb"
+       fill-rule="evenodd"
+       d="m 12,10 h 206 c 1.33333,0 2,0.666667 2,2 l 0,534.55012 c 0,1.79008 -0.66667,2.68513 -2,2.68513 H 12 c -1.333333,0 -2,-0.89505 -2,-2.68513 L 10,12 c 0,-1.333333 0.666667,-2 2,-2 z m 7.8,42 c 0,2.871883 2.328119,5.199998 5.2,5.199998 2.871881,0 5.2,-2.328115 5.2,-5.199998 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.871883 2.32812,5.199998 5.2,5.199998 2.87188,0 5.2,-2.328115 5.2,-5.199998 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.871883 2.328119,5.199998 5.2,5.199998 2.871881,0 5.2,-2.328115 5.2,-5.199998 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.871883 2.32812,5.199998 5.2,5.199998 2.87188,0 5.2,-2.328115 5.2,-5.199998 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z M 19.8,179 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z M 19.8,306 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z M 19.8,433 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -180,25.4 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 180,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m -129,0 c 0,2.87188 2.328119,5.2 5.2,5.2 2.871881,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 25.4,0 c 0,2.87188 2.328119,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 25.4,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z m 25.4,0 c 0,2.87188 2.32812,5.2 5.2,5.2 2.87188,0 5.2,-2.32812 5.2,-5.2 0,-6.93333 -10.4,-6.93333 -10.4,0 z"
+       id="path20"
+       sodipodi:nodetypes="sssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss" /><clipPath id="board-rim-clip"><path d="m 12,10 h 206 c 1.33333,0 2,0.666667 2,2 l 0,534.55012 c 0,1.79008 -0.66667,2.68513 -2,2.68513 H 12 c -1.333333,0 -2,-0.89505 -2,-2.68513 L 10,12 c 0,-1.333333 0.666667,-2 2,-2 z" /></clipPath><path id="board-rim" d="m 12,10 h 206 c 1.33333,0 2,0.666667 2,2 l 0,534.55012 c 0,1.79008 -0.66667,2.68513 -2,2.68513 H 12 c -1.333333,0 -2,-0.89505 -2,-2.68513 L 10,12 c 0,-1.333333 0.666667,-2 2,-2 z" fill="none" stroke="#5d636b" stroke-width="3.5" clip-path="url(#board-rim-clip)" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" id="pinout-connectors" inkscape:groupmode="layer" inkscape:label="Connectors below annular rings">
+    <g id="pinout-gp0-connectors" data-label-group="pinout-gp0">
+      
+      <path id="pinout-gp0-line" d="M 17.2 52 H 1.7 M -34.3 52 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp1-connectors" data-label-group="pinout-gp1">
+      
+      <path id="pinout-gp1-line" d="M 17.2 77.4 H 1.7 M -34.3 77.4 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp2-connectors" data-label-group="pinout-gp2">
+      
+      <path id="pinout-gp2-line" d="M 17.2 102.8 H 1.7 M -34.3 102.8 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp3-connectors" data-label-group="pinout-gp3">
+      
+      <path id="pinout-gp3-line" d="M 17.2 128.2 H 1.7 M -34.3 128.2 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp4-connectors" data-label-group="pinout-gp4">
+      
+      <path id="pinout-gp4-line" d="M 17.2 153.6 H 1.7 M -34.3 153.6 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp5-connectors" data-label-group="pinout-gp5">
+      
+      <path id="pinout-gp5-line" d="M 17.2 204.4 H 1.7 M -34.3 204.4 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp6-connectors" data-label-group="pinout-gp6">
+      
+      <path id="pinout-gp6-line" d="M 17.2 229.8 H 1.7 M -34.3 229.8 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp7-connectors" data-label-group="pinout-gp7">
+      
+      <path id="pinout-gp7-line" d="M 17.2 255.2 H 1.7 M -34.3 255.2 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp8-connectors" data-label-group="pinout-gp8">
+      
+      <path id="pinout-gp8-line" d="M 17.2 280.6 H 1.7 M -34.3 280.6 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp9-connectors" data-label-group="pinout-gp9">
+      
+      <path id="pinout-gp9-line" d="M 17.2 306 H 1.7 M -34.3 306 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp10-connectors" data-label-group="pinout-gp10">
+      
+      <path id="pinout-gp10-line" d="M 17.2 331.4 H 1.7 M -34.3 331.4 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp11-connectors" data-label-group="pinout-gp11">
+      
+      <path id="pinout-gp11-line" d="M 17.2 356.8 H 1.7 M -34.3 356.8 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp12-connectors" data-label-group="pinout-gp12">
+      
+      <path id="pinout-gp12-line" d="M 17.2 382.2 H 1.7 M -34.3 382.2 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp13-connectors" data-label-group="pinout-gp13">
+      
+      <path id="pinout-gp13-line" d="M 17.2 433 H 1.7 M -34.3 433 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp14-connectors" data-label-group="pinout-gp14">
+      
+      <path id="pinout-gp14-line" d="M 17.2 458.4 H 1.7 M -34.3 458.4 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp15-connectors" data-label-group="pinout-gp15">
+      
+      <path id="pinout-gp15-line" d="M 17.2 483.8 H 1.7 M -34.3 483.8 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp16-connectors" data-label-group="pinout-gp16">
+      
+      <path id="pinout-gp16-line" d="M 17.2 509.2 H 1.7 M -34.3 509.2 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp17-connectors" data-label-group="pinout-gp17">
+      
+      <path id="pinout-gp17-line" d="M 17.2 534.6 H 1.7 M -34.3 534.6 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp18-connectors" data-label-group="pinout-gp18">
+      
+      <path id="pinout-gp18-line" d="M 212.8 534.6 H 228.3 M 264.3 534.6 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp19-connectors" data-label-group="pinout-gp19">
+      
+      <path id="pinout-gp19-line" d="M 212.8 509.2 H 228.3 M 264.3 509.2 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp20-connectors" data-label-group="pinout-gp20">
+      
+      <path id="pinout-gp20-line" d="M 212.8 483.8 H 228.3 M 264.3 483.8 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp21-connectors" data-label-group="pinout-gp21">
+      
+      <path id="pinout-gp21-line" d="M 212.8 458.4 H 228.3 M 264.3 458.4 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp22-connectors" data-label-group="pinout-gp22">
+      
+      <path id="pinout-gp22-line" d="M 212.8 433 H 228.3 M 264.3 433 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp24-connectors" data-label-group="pinout-gp24">
+      
+      <path id="pinout-gp24-line" d="M 212.8 382.2 H 228.3 M 264.3 382.2 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp25-connectors" data-label-group="pinout-gp25">
+      
+      <path id="pinout-gp25-line" d="M 212.8 356.8 H 228.3 M 264.3 356.8 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp26-connectors" data-label-group="pinout-gp26">
+      
+      <path id="pinout-gp26-line" d="M 212.8 306 H 228.3 M 264.3 306 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp27-connectors" data-label-group="pinout-gp27">
+      
+      <path id="pinout-gp27-line" d="M 212.8 280.6 H 228.3 M 264.3 280.6 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp28-connectors" data-label-group="pinout-gp28">
+      
+      <path id="pinout-gp28-line" d="M 212.8 255.2 H 228.3 M 264.3 255.2 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-gp29-connectors" data-label-group="pinout-gp29">
+      
+      <path id="pinout-gp29-line" d="M 212.8 229.8 H 228.3 M 264.3 229.8 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-ground-0-connectors" data-label-group="pinout-ground-0">
+      
+      <path id="pinout-ground-0-line" d="M 17.2 179 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-ground-1-connectors" data-label-group="pinout-ground-1">
+      
+      <path id="pinout-ground-1-line" d="M 17.2 407.6 H -49.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-ground-2-connectors" data-label-group="pinout-ground-2">
+      
+      <path id="pinout-ground-2-line" d="M 212.8 331.4 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-5v-connectors" data-label-group="pinout-5v">
+      
+      <path id="pinout-5v-line" d="M 212.8 77.4 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    <g id="pinout-3v3-connectors" data-label-group="pinout-3v3">
+      
+      <path id="pinout-3v3-line" d="M 212.8 153.6 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" />
+    </g>
+    
+  <g id="pinout-ground-3-connectors" data-label-group="pinout-ground-3"><path id="pinout-ground-3-line" d="M 212.8 102.8 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" /></g><g id="pinout-en-connectors" data-label-group="pinout-en"><path id="pinout-en-line" d="M 212.8 128.2 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" /></g><g id="pinout-ground-4-connectors" data-label-group="pinout-ground-4"><path id="pinout-ground-4-line" d="M 212.8 179 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" /></g><g id="pinout-reset-connectors" data-label-group="pinout-reset"><path id="pinout-reset-line" d="M 212.8 204.4 H 279.3" class="pinout-connector" stroke="#8A9092" stroke-width="3.2" fill="none" /></g></g>
+  <g
+     id="left-header"
+     inkscape:groupmode="layer"
+     inkscape:label="Left header">
+    <g
+       id="left-pad-01"
+       data-silk="0">
+      <use
+         href="#round-pad"
+         x="25"
+         y="52"
+         id="use20" />
+      <text
+         class="label"
+         x="39"
+         y="55.8"
+         id="text20">0</text>
+    </g>
+    <g
+       id="left-pad-02"
+       data-silk="1">
+      <use
+         href="#round-pad"
+         x="25"
+         y="77.4"
+         id="use21" />
+      <text
+         class="label"
+         x="39"
+         y="81.2"
+         id="text21">1</text>
+    </g>
+    <g
+       id="left-pad-03"
+       data-silk="2">
+      <use
+         href="#round-pad"
+         x="25"
+         y="102.8"
+         id="use22" />
+      <text
+         class="label"
+         x="39"
+         y="106.6"
+         id="text22">2</text>
+    </g>
+    <g
+       id="left-pad-04"
+       data-silk="3">
+      <use
+         href="#round-pad"
+         x="25"
+         y="128.2"
+         id="use23" />
+      <text
+         class="label"
+         x="39"
+         y="132"
+         id="text23">3</text>
+    </g>
+    <g
+       id="left-pad-05"
+       data-silk="4">
+      <use
+         href="#round-pad"
+         x="25"
+         y="153.6"
+         id="use24" />
+      <text
+         class="label"
+         x="39"
+         y="157.4"
+         id="text24">4</text>
+    </g>
+    <g
+       id="left-pad-06"
+       data-silk="G">
+      <use
+         href="#square-pad"
+         x="25"
+         y="179"
+         id="use25" />
+      <text
+         class="label"
+         x="39"
+         y="182.8"
+         id="text25">G</text>
+    </g>
+    <g
+       id="left-pad-07"
+       data-silk="5">
+      <use
+         href="#round-pad"
+         x="25"
+         y="204.4"
+         id="use26" />
+      <text
+         class="label"
+         x="39"
+         y="208.2"
+         id="text26">5</text>
+    </g>
+    <g
+       id="left-pad-08"
+       data-silk="6">
+      <use
+         href="#round-pad"
+         x="25"
+         y="229.8"
+         id="use27" />
+      <text
+         class="label"
+         x="39"
+         y="233.6"
+         id="text27">6</text>
+    </g>
+    <g
+       id="left-pad-09"
+       data-silk="7">
+      <use
+         href="#round-pad"
+         x="25"
+         y="255.2"
+         id="use28" />
+      <text
+         class="label"
+         x="39"
+         y="259"
+         id="text28">7</text>
+    </g>
+    <g
+       id="left-pad-10"
+       data-silk="8">
+      <use
+         href="#round-pad"
+         x="25"
+         y="280.6"
+         id="use29" />
+      <text
+         class="label"
+         x="39"
+         y="284.4"
+         id="text29">8</text>
+    </g>
+    <g
+       id="left-pad-11"
+       data-silk="9">
+      <use
+         href="#round-pad"
+         x="25"
+         y="306"
+         id="use30" />
+      <text
+         class="label"
+         x="39"
+         y="309.8"
+         id="text30">9</text>
+    </g>
+    <g
+       id="left-pad-12"
+       data-silk="10">
+      <use
+         href="#round-pad"
+         x="25"
+         y="331.4"
+         id="use31" />
+      <text
+         class="label"
+         x="39"
+         y="335.2"
+         id="text31">10</text>
+    </g>
+    <g
+       id="left-pad-13"
+       data-silk="11">
+      <use
+         href="#round-pad"
+         x="25"
+         y="356.8"
+         id="use32" />
+      <text
+         class="label"
+         x="39"
+         y="360.6"
+         id="text32">11</text>
+    </g>
+    <g
+       id="left-pad-14"
+       data-silk="12">
+      <use
+         href="#round-pad"
+         x="25"
+         y="382.2"
+         id="use33" />
+      <text
+         class="label"
+         x="39"
+         y="386"
+         id="text33">12</text>
+    </g>
+    <g
+       id="left-pad-15"
+       data-silk="G">
+      <use
+         href="#square-pad"
+         x="25"
+         y="407.6"
+         id="use34" />
+      <text
+         class="label"
+         x="39"
+         y="411.4"
+         id="text34">G</text>
+    </g>
+    <g
+       id="left-pad-16"
+       data-silk="13">
+      <use
+         href="#round-pad"
+         x="25"
+         y="433"
+         id="use35" />
+      <text
+         class="label"
+         x="39"
+         y="436.8"
+         id="text35">13</text>
+    </g>
+    <g
+       id="left-pad-17"
+       data-silk="14">
+      <use
+         href="#round-pad"
+         x="25"
+         y="458.4"
+         id="use36" />
+      <text
+         class="label"
+         x="39"
+         y="462.2"
+         id="text36">14</text>
+    </g>
+    <g
+       id="left-pad-18"
+       data-silk="15">
+      <use
+         href="#round-pad"
+         x="25"
+         y="483.8"
+         id="use37" />
+      <text
+         class="label"
+         x="39"
+         y="487.6"
+         id="text37">15</text>
+    </g>
+    <g
+       id="left-pad-19"
+       data-silk="16">
+      <use
+         href="#round-pad"
+         x="25"
+         y="509.2"
+         id="use38" />
+      <text
+         class="label"
+         x="39"
+         y="513"
+         id="text38">16</text>
+    </g>
+    <g
+       id="left-pad-20"
+       data-silk="17">
+      <use
+         href="#round-pad"
+         x="25"
+         y="534.6"
+         id="use39" />
+      <text
+         class="label"
+         x="39"
+         y="538.4"
+         id="text39">17</text>
+    </g>
+  </g>
+  <g
+     id="right-header"
+     inkscape:groupmode="layer"
+     inkscape:label="Right header">
+    <g
+       id="right-pad-01"
+       data-silk="">
+      <use
+         href="#round-pad"
+         x="205"
+         y="52"
+         id="use40" />
+    </g>
+    <g
+       id="right-pad-02"
+       data-silk="">
+      <use
+         href="#round-pad"
+         x="205"
+         y="77.4"
+         id="use41" />
+    </g>
+    <g
+       id="right-pad-03"
+       data-silk="">
+      <use
+         href="#square-pad"
+         x="205"
+         y="102.8"
+         id="use42" />
+    </g>
+    <g
+       id="right-pad-04"
+       data-silk="">
+      <use
+         href="#round-pad"
+         x="205"
+         y="128.2"
+         id="use43" />
+    </g>
+    <g
+       id="right-pad-05"
+       data-silk="">
+      <use
+         href="#round-pad"
+         x="205"
+         y="153.6"
+         id="use44" />
+    </g>
+    <g
+       id="right-pad-06"
+       data-silk="">
+      <use
+         href="#square-pad"
+         x="205"
+         y="179"
+         id="use45" />
+    </g>
+    <g
+       id="right-pad-07"
+       data-silk="RUN">
+      <use
+         href="#round-pad"
+         x="205"
+         y="204.4"
+         id="use46" />
+      <text
+         class="label"
+         text-anchor="middle"
+         transform="translate(190 204.4) rotate(-90)"
+         id="text46">RUN</text>
+    </g>
+    <g
+       id="right-pad-08"
+       data-silk="A3">
+      <use
+         href="#round-pad"
+         x="205"
+         y="229.8"
+         id="use47" />
+      <text
+         class="label"
+         text-anchor="middle"
+         transform="translate(190 229.8) rotate(-90)"
+         id="text47">A3</text>
+    </g>
+    <g
+       id="right-pad-09"
+       data-silk="A2">
+      <use
+         href="#round-pad"
+         x="205"
+         y="255.2"
+         id="use48" />
+      <text
+         class="label"
+         text-anchor="middle"
+         transform="translate(190 255.2) rotate(-90)"
+         id="text48">A2</text>
+    </g>
+    <g
+       id="right-pad-10"
+       data-silk="A1">
+      <use
+         href="#round-pad"
+         x="205"
+         y="280.6"
+         id="use49" />
+      <text
+         class="label"
+         text-anchor="middle"
+         transform="translate(190 280.6) rotate(-90)"
+         id="text49">A1</text>
+    </g>
+    <g
+       id="right-pad-11"
+       data-silk="A0">
+      <use
+         href="#round-pad"
+         x="205"
+         y="306"
+         id="use50" />
+      <text
+         class="label"
+         text-anchor="middle"
+         transform="translate(190 306) rotate(-90)"
+         id="text50">A0</text>
+    </g>
+    <g
+       id="right-pad-12"
+       data-silk="AG">
+      <use
+         href="#square-pad"
+         x="205"
+         y="331.4"
+         id="use51" />
+      <text
+         class="label"
+         text-anchor="middle"
+         transform="translate(190 331.4) rotate(-90)"
+         id="text51">AG</text>
+    </g>
+    <g
+       id="right-pad-13"
+       data-silk="25">
+      <use
+         href="#round-pad"
+         x="205"
+         y="356.8"
+         id="use52" />
+      <text
+         class="label"
+         text-anchor="end"
+         x="191"
+         y="360.6"
+         id="text52">25</text>
+    </g>
+    <g
+       id="right-pad-14"
+       data-silk="24">
+      <use
+         href="#round-pad"
+         x="205"
+         y="382.2"
+         id="use53" />
+      <text
+         class="label"
+         text-anchor="end"
+         x="191"
+         y="386"
+         id="text53">24</text>
+    </g>
+    <g
+       id="right-pad-15"
+       data-silk="23">
+      <use
+         href="#round-pad"
+         x="205"
+         y="407.6"
+         id="use54" />
+      <text
+         class="label"
+         text-anchor="end"
+         x="191"
+         y="411.4"
+         id="text54">23</text>
+    </g>
+    <g
+       id="right-pad-16"
+       data-silk="22">
+      <use
+         href="#round-pad"
+         x="205"
+         y="433"
+         id="use55" />
+      <text
+         class="label"
+         text-anchor="end"
+         x="191"
+         y="436.8"
+         id="text55">22</text>
+    </g>
+    <g
+       id="right-pad-17"
+       data-silk="21">
+      <use
+         href="#round-pad"
+         x="205"
+         y="458.4"
+         id="use56" />
+      <text
+         class="label"
+         text-anchor="end"
+         x="191"
+         y="462.2"
+         id="text56">21</text>
+    </g>
+    <g
+       id="right-pad-18"
+       data-silk="20">
+      <use
+         href="#round-pad"
+         x="205"
+         y="483.8"
+         id="use57" />
+      <text
+         class="label"
+         text-anchor="end"
+         x="191"
+         y="487.6"
+         id="text57">20</text>
+    </g>
+    <g
+       id="right-pad-19"
+       data-silk="19">
+      <use
+         href="#round-pad"
+         x="205"
+         y="509.2"
+         id="use58" />
+      <text
+         class="label"
+         text-anchor="end"
+         x="191"
+         y="513"
+         id="text58">19</text>
+    </g>
+    <g
+       id="right-pad-20"
+       data-silk="18">
+      <use
+         href="#round-pad"
+         x="205"
+         y="534.6"
+         id="use59" />
+      <text
+         class="label"
+         text-anchor="end"
+         x="191"
+         y="538.4"
+         id="text59">18</text>
+    </g>
+  </g>
+  <g
+     id="debug-header"
+     inkscape:groupmode="layer"
+     inkscape:label="Bottom debug header">
+    <g
+       id="debug-pad-1"
+       data-silk="3V3">
+      <use
+         href="#round-pad"
+         x="76"
+         y="534.6"
+         id="use60" />
+      <text
+         class="label"
+         transform="translate(79.5 516) rotate(-90)"
+         id="text60">3V3</text>
+    </g>
+    <g
+       id="debug-pad-2"
+       data-silk="GND">
+      <use
+         href="#square-pad"
+         x="101.4"
+         y="534.6"
+         id="use61" />
+      <text
+         class="label"
+         transform="translate(104.9 516) rotate(-90)"
+         id="text61">GND</text>
+    </g>
+    <g
+       id="debug-pad-3"
+       data-silk="SWCLK">
+      <use
+         href="#round-pad"
+         x="126.8"
+         y="534.6"
+         id="use62" />
+      <text
+         class="label"
+         transform="translate(130.3 516) rotate(-90)"
+         id="text62">SWCLK</text>
+    </g>
+    <g
+       id="debug-pad-4"
+       data-silk="SWIO">
+      <use
+         href="#round-pad"
+         x="152.2"
+         y="534.6"
+         id="use63" />
+      <text
+         class="label"
+         transform="translate(155.7 516) rotate(-90)"
+         id="text63">SWIO</text>
+    </g>
+  </g>
+  <g
+     id="usb-c"
+     inkscape:groupmode="layer"
+     inkscape:label="USB-C connector">
+    <rect
+       class="metal"
+       x="70"
+       y="4"
+       width="92"
+       height="76.535416"
+       id="rect63"
+       style="stroke-width:0.912089" />
+  </g>
+  <g
+     id="bootsel"
+     inkscape:groupmode="layer"
+     inkscape:label="BOOTSEL switch">
+    <rect
+       class="metal"
+       x="79"
+       y="127"
+       width="34"
+       height="43"
+       rx="2"
+       id="rect64" />
+    <rect
+       class="chip"
+       x="84"
+       y="133"
+       width="24"
+       height="31"
+       rx="12"
+       id="rect65" />
+    <rect
+       class="chip"
+       x="87"
+       y="136"
+       width="18"
+       height="25"
+       rx="9"
+       id="rect66" />
+    <rect
+       class="silk"
+       x="79"
+       y="127"
+       width="7"
+       height="6"
+       rx="1"
+       id="rect67" />
+    <rect
+       class="silk"
+       x="106"
+       y="127"
+       width="7"
+       height="6"
+       rx="1"
+       id="rect68" />
+    <rect
+       class="silk"
+       x="79"
+       y="164"
+       width="7"
+       height="6"
+       rx="1"
+       id="rect69" />
+    <rect
+       class="silk"
+       x="106"
+       y="164"
+       width="7"
+       height="6"
+       rx="1"
+       id="rect70" />
+    <text
+       class="label"
+       transform="rotate(-90)"
+       id="text70"
+       x="-174.25951"
+       y="75.456749">BOOTSEL</text>
+  </g>
+  <g
+     id="flash-memory"
+     inkscape:groupmode="layer"
+     inkscape:label="Flash memory">
+    <g
+       class="metal"
+       id="g78"
+       transform="matrix(1,0,0,0.9254776,0,20.49366)">
+      <rect
+         x="86"
+         y="180"
+         width="6"
+         height="29"
+         id="rect71" />
+      <rect
+         x="99"
+         y="180"
+         width="6"
+         height="29"
+         id="rect72" />
+      <rect
+         x="112"
+         y="180"
+         width="6"
+         height="29"
+         id="rect73" />
+      <rect
+         x="125"
+         y="180"
+         width="6"
+         height="29"
+         id="rect74" />
+      <rect
+         x="86"
+         y="253"
+         width="6"
+         height="22"
+         id="rect75" />
+      <rect
+         x="99"
+         y="253"
+         width="6"
+         height="22"
+         id="rect76" />
+      <rect
+         x="112"
+         y="253"
+         width="6"
+         height="22"
+         id="rect77" />
+      <rect
+         x="125"
+         y="253"
+         width="6"
+         height="22"
+         id="rect78" />
+    </g>
+    <rect
+       class="chip"
+       x="82"
+       y="205"
+       width="53"
+       height="52"
+       rx="1"
+       id="rect79" />
+    <circle
+       class="metal"
+       cx="129"
+       cy="211"
+       r="1.6"
+       id="circle79" />
+  </g>
+  <g
+     id="rp2040"
+     inkscape:groupmode="layer"
+     inkscape:label="RP2040 microcontroller"
+     transform="translate(79 326)">
+    <use
+       href="#qfn-edge"
+       id="use79" />
+    <use
+       href="#qfn-edge"
+       transform="rotate(90 35 35)"
+       id="use80" />
+    <use
+       href="#qfn-edge"
+       transform="rotate(180 35 35)"
+       id="use81" />
+    <use
+       href="#qfn-edge"
+       transform="rotate(270 35 35)"
+       id="use82" />
+    <rect
+       class="chip"
+       width="70"
+       height="70"
+       rx="1"
+       id="rect82" />
+    <circle
+       class="metal"
+       cx="6"
+       cy="6"
+       r="1.6"
+       id="circle82" />
+  </g>
+  <g
+     id="power-devices"
+     inkscape:groupmode="layer"
+     inkscape:label="Power devices">
+    <rect
+       class="metal"
+       x="175"
+       y="53"
+       width="5"
+       height="23"
+       id="rect83" />
+    <rect
+       class="chip"
+       x="171"
+       y="57"
+       width="13"
+       height="16"
+       rx="1"
+       id="rect84" />
+    <g
+       class="metal"
+       id="g89">
+      <rect
+         x="154"
+         y="129"
+         width="5"
+         height="9"
+         id="rect85" />
+      <rect
+         x="164"
+         y="129"
+         width="5"
+         height="9"
+         id="rect86" />
+      <rect
+         x="174"
+         y="129"
+         width="5"
+         height="9"
+         id="rect87" />
+      <rect
+         x="154"
+         y="150"
+         width="5"
+         height="9"
+         id="rect88" />
+      <rect
+         x="174"
+         y="150"
+         width="5"
+         height="9"
+         id="rect89" />
+    </g>
+    <rect
+       class="chip"
+       x="151"
+       y="136"
+       width="31"
+       height="16"
+       rx="1"
+       id="rect90" />
+  </g>
+  <g
+     id="passives"
+     inkscape:groupmode="layer"
+     inkscape:label="Passive components">
+    <use
+       href="#capacitor"
+       transform="matrix(1,0,0,1.3229712,166,115.7824)"
+       id="use90" />
+    <use
+       href="#capacitor"
+       transform="matrix(1,0,0,1.35135,165.67703,171.17299)"
+       id="use91" />
+    <use
+       href="#resistor"
+       transform="translate(97 109) rotate(90)"
+       id="use92" />
+    <use
+       href="#resistor"
+       transform="translate(135 109) rotate(90)"
+       id="use93" />
+    <use
+       href="#resistor"
+       transform="translate(144 143) rotate(90)"
+       id="use94" />
+    <use
+       href="#resistor"
+       transform="translate(125 168)"
+       id="use95" />
+    <use
+       href="#small-capacitor"
+       transform="translate(165 189)"
+       id="use96" />
+    <use
+       href="#small-capacitor"
+       transform="translate(122.51556,281.94119)"
+       id="use97" />
+    <use
+       href="#small-capacitor"
+       transform="translate(106 297) rotate(90)"
+       id="use98" />
+    <use
+       href="#small-capacitor"
+       transform="translate(115 297) rotate(90)"
+       id="use99" />
+    <use
+       href="#resistor"
+       transform="translate(124 297) rotate(90)"
+       id="use100" />
+    <use
+       href="#resistor"
+       transform="translate(134 297) rotate(90)"
+       id="use101" />
+    <use
+       href="#small-capacitor"
+       transform="translate(144 297) rotate(90)"
+       id="use102" />
+    <use
+       href="#small-capacitor"
+       transform="translate(153 297) rotate(90)"
+       id="use103" />
+    <use
+       href="#resistor"
+       transform="translate(163 286) rotate(90) scale(1.4)"
+       id="use104" />
+    <use
+       href="#small-capacitor"
+       transform="translate(78 310) rotate(90)"
+       id="use105" />
+    <use
+       href="#small-capacitor"
+       transform="translate(164 310)"
+       id="use106" />
+    <use
+       href="#small-capacitor"
+       transform="translate(164 319)"
+       id="use107" />
+    <use
+       href="#small-capacitor"
+       transform="translate(164 331)"
+       id="use108" />
+    <use
+       href="#small-capacitor"
+       transform="translate(168 369)"
+       id="use109" />
+    <use
+       href="#small-capacitor"
+       transform="translate(57 370)"
+       id="use110" />
+    <use
+       href="#small-capacitor"
+       transform="translate(116 421) rotate(90)"
+       id="use111" />
+    <use
+       href="#small-capacitor"
+       transform="translate(126 421) rotate(90)"
+       id="use112" />
+    <use
+       href="#small-capacitor"
+       transform="translate(63 441) rotate(90)"
+       id="use113" />
+    <use
+       href="#small-capacitor"
+       transform="translate(115 441) rotate(90)"
+       id="use114" />
+    <use
+       href="#resistor"
+       transform="translate(166 464) rotate(90)"
+       id="use115" />
+    <rect
+       class="metal"
+       x="162"
+       y="477"
+       width="9"
+       height="22"
+       rx="1"
+       id="rect115" />
+    <rect
+       class="silk"
+       x="163"
+       y="482"
+       width="7"
+       height="11"
+       id="rect116" />
+  </g>
+  <g
+     id="crystal"
+     inkscape:groupmode="layer"
+     inkscape:label="12 MHz crystal">
+    <rect
+       class="gold"
+       x="74"
+       y="428"
+       width="34"
+       height="27"
+       rx="3"
+       id="rect117" />
+    <rect
+       class="metal"
+       x="76"
+       y="430"
+       width="30"
+       height="23"
+       rx="2"
+       id="rect118" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" id="pinout-labels" inkscape:groupmode="layer" inkscape:label="GPIO and power labels">
+    <g id="pinout-gp0" data-gpio="0" data-source-cell="B4" data-source-value="Maple A" data-anchor-x="17.2" data-anchor-y="52" data-interface="maple">
+      <rect id="pinout-gp0-gpio-pill" x="-34.3" y="43" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp0-gpio-text" class="pinout-label" x="-16.3" y="52" fill="#222628" stroke="none">GP0</text>
+      <rect id="pinout-gp0-function-pill" x="-139.3" y="43" width="90" height="18" rx="9" fill="#B98CF0" stroke="none" />
+      <text id="pinout-gp0-function-text" class="pinout-label" x="-94.3" y="52" fill="#222628" stroke="none">MAPLE A</text>
+    </g>
+    <g id="pinout-gp1" data-gpio="1" data-source-cell="B5" data-source-value="Maple B" data-anchor-x="17.2" data-anchor-y="77.4" data-interface="maple">
+      <rect id="pinout-gp1-gpio-pill" x="-34.3" y="68.4" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp1-gpio-text" class="pinout-label" x="-16.3" y="77.4" fill="#222628" stroke="none">GP1</text>
+      <rect id="pinout-gp1-function-pill" x="-139.3" y="68.4" width="90" height="18" rx="9" fill="#B98CF0" stroke="none" />
+      <text id="pinout-gp1-function-text" class="pinout-label" x="-94.3" y="77.4" fill="#222628" stroke="none">MAPLE B</text>
+    </g>
+    <g id="pinout-gp2" data-gpio="2" data-source-cell="B6" data-source-value="OLED_SCK" data-anchor-x="17.2" data-anchor-y="102.8" data-interface="spi">
+      <rect id="pinout-gp2-gpio-pill" x="-34.3" y="93.8" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp2-gpio-text" class="pinout-label" x="-16.3" y="102.8" fill="#222628" stroke="none">GP2</text>
+      <rect id="pinout-gp2-function-pill" x="-139.3" y="93.8" width="90" height="18" rx="9" fill="#FA8CC0" stroke="none" />
+      <text id="pinout-gp2-function-text" class="pinout-label" x="-94.3" y="102.8" fill="#222628" stroke="none">SPI SCL</text>
+    </g>
+    <g id="pinout-gp3" data-gpio="3" data-source-cell="B7" data-source-value="OLED_SDA" data-anchor-x="17.2" data-anchor-y="128.2" data-interface="spi">
+      <rect id="pinout-gp3-gpio-pill" x="-34.3" y="119.19999999999999" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp3-gpio-text" class="pinout-label" x="-16.3" y="128.2" fill="#222628" stroke="none">GP3</text>
+      <rect id="pinout-gp3-function-pill" x="-139.3" y="119.19999999999999" width="90" height="18" rx="9" fill="#FA8CC0" stroke="none" />
+      <text id="pinout-gp3-function-text" class="pinout-label" x="-94.3" y="128.2" fill="#222628" stroke="none">SPI SDA</text>
+    </g>
+    <g id="pinout-gp4" data-gpio="4" data-source-cell="B8" data-source-value="OLED_RST" data-anchor-x="17.2" data-anchor-y="153.6" data-interface="spi">
+      <rect id="pinout-gp4-gpio-pill" x="-34.3" y="144.6" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp4-gpio-text" class="pinout-label" x="-16.3" y="153.6" fill="#222628" stroke="none">GP4</text>
+      <rect id="pinout-gp4-function-pill" x="-139.3" y="144.6" width="90" height="18" rx="9" fill="#FA8CC0" stroke="none" />
+      <text id="pinout-gp4-function-text" class="pinout-label" x="-94.3" y="153.6" fill="#222628" stroke="none">SPI RST</text>
+    </g>
+    <g id="pinout-gp5" data-gpio="5" data-source-cell="B9" data-source-value="OLED_DC" data-anchor-x="17.2" data-anchor-y="204.4" data-interface="spi">
+      <rect id="pinout-gp5-gpio-pill" x="-34.3" y="195.4" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp5-gpio-text" class="pinout-label" x="-16.3" y="204.4" fill="#222628" stroke="none">GP5</text>
+      <rect id="pinout-gp5-function-pill" x="-139.3" y="195.4" width="90" height="18" rx="9" fill="#FA8CC0" stroke="none" />
+      <text id="pinout-gp5-function-text" class="pinout-label" x="-94.3" y="204.4" fill="#222628" stroke="none">SPI DC</text>
+    </g>
+    <g id="pinout-gp6" data-gpio="6" data-source-cell="B10" data-source-value="A" data-anchor-x="17.2" data-anchor-y="229.8" data-interface="digital">
+      <rect id="pinout-gp6-gpio-pill" x="-34.3" y="220.8" width="36" height="18" rx="9" stroke="none" fill="#ECECEC" />
+      <text id="pinout-gp6-gpio-text" class="pinout-label" x="-16.3" y="229.8" fill="#222628" stroke="none">GP6</text>
+      <rect id="pinout-gp6-function-pill" x="-139.3" y="220.8" width="90" height="18" rx="9" stroke="none" fill="#A9EC72" />
+      <text id="pinout-gp6-function-text" class="pinout-label" x="-94.3" y="229.8" fill="#222628" stroke="none">A</text>
+    </g>
+    <g id="pinout-gp7" data-gpio="7" data-source-cell="B11" data-source-value="B" data-anchor-x="17.2" data-anchor-y="255.2" data-interface="digital">
+      <rect id="pinout-gp7-gpio-pill" x="-34.3" y="246.2" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp7-gpio-text" class="pinout-label" x="-16.3" y="255.2" fill="#222628" stroke="none">GP7</text>
+      <rect id="pinout-gp7-function-pill" x="-139.3" y="246.2" width="90" height="18" rx="9" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp7-function-text" class="pinout-label" x="-94.3" y="255.2" fill="#222628" stroke="none">B</text>
+    </g>
+    <g id="pinout-gp8" data-gpio="8" data-source-cell="B12" data-source-value="X" data-anchor-x="17.2" data-anchor-y="280.6" data-interface="digital">
+      <rect id="pinout-gp8-gpio-pill" x="-34.3" y="271.6" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp8-gpio-text" class="pinout-label" x="-16.3" y="280.6" fill="#222628" stroke="none">GP8</text>
+      <rect id="pinout-gp8-function-pill" x="-139.3" y="271.6" width="90" height="18" rx="9" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp8-function-text" class="pinout-label" x="-94.3" y="280.60001" fill="#222628" stroke="none">X</text>
+    </g>
+    <g id="pinout-gp9" data-gpio="9" data-source-cell="B13" data-source-value="Y" data-anchor-x="17.2" data-anchor-y="306" data-interface="digital">
+      <rect id="pinout-gp9-gpio-pill" x="-34.3" y="297" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp9-gpio-text" class="pinout-label" x="-16.3" y="306" fill="#222628" stroke="none">GP9</text>
+      <rect id="pinout-gp9-function-pill" x="-139.3" y="297" width="90" height="18" rx="9" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp9-function-text" class="pinout-label" x="-94.3" y="306" fill="#222628" stroke="none">Y</text>
+    </g>
+    <g id="pinout-gp10" data-gpio="10" data-source-cell="B14" data-source-value="DU" data-anchor-x="17.2" data-anchor-y="331.4" data-interface="digital">
+      <rect id="pinout-gp10-gpio-pill" x="-34.3" y="322.4" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp10-gpio-text" class="pinout-label" x="-16.3" y="331.4" fill="#222628" stroke="none">GP10</text>
+      <rect id="pinout-gp10-function-pill" x="-139.3" y="322.4" width="90" height="18" rx="9" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp10-function-text" class="pinout-label" x="-94.3" y="331.39999" fill="#222628" stroke="none">DU</text>
+    </g>
+    <g id="pinout-gp11" data-gpio="11" data-source-cell="B15" data-source-value="DD" data-anchor-x="17.2" data-anchor-y="356.8" data-interface="digital">
+      <rect id="pinout-gp11-gpio-pill" x="-34.3" y="347.8" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp11-gpio-text" class="pinout-label" x="-16.3" y="356.8" fill="#222628" stroke="none">GP11</text>
+      <rect id="pinout-gp11-function-pill" x="-139.3" y="347.8" width="90" height="18" rx="9" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp11-function-text" class="pinout-label" x="-94.3" y="356.79999" fill="#222628" stroke="none">DD</text>
+    </g>
+    <g id="pinout-gp12" data-gpio="12" data-source-cell="B16" data-source-value="DL" data-anchor-x="17.2" data-anchor-y="382.2" data-interface="digital">
+      <rect id="pinout-gp12-gpio-pill" x="-34.3" y="373.2" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp12-gpio-text" class="pinout-label" x="-16.3" y="382.2" fill="#222628" stroke="none">GP12</text>
+      <rect id="pinout-gp12-function-pill" x="-139.3" y="373.2" width="90" height="18" rx="9" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp12-function-text" class="pinout-label" x="-94.3" y="382.20001" fill="#222628" stroke="none">DL</text>
+    </g>
+    <g id="pinout-gp13" data-gpio="13" data-source-cell="B17" data-source-value="DR" data-anchor-x="17.2" data-anchor-y="433" data-interface="digital">
+      <rect id="pinout-gp13-gpio-pill" x="-34.3" y="424" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp13-gpio-text" class="pinout-label" x="-16.3" y="433" fill="#222628" stroke="none">GP13</text>
+      <rect id="pinout-gp13-function-pill" x="-139.3" y="424" width="90" height="18" rx="9" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp13-function-text" class="pinout-label" x="-94.3" y="433" fill="#222628" stroke="none">DR</text>
+    </g>
+    <g id="pinout-gp14" data-gpio="14" data-source-cell="B18" data-source-value="START" data-anchor-x="17.2" data-anchor-y="458.4" data-interface="digital">
+      <rect id="pinout-gp14-gpio-pill" x="-34.3" y="449.4" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp14-gpio-text" class="pinout-label" x="-16.3" y="458.4" fill="#222628" stroke="none">GP14</text>
+      <rect id="pinout-gp14-function-pill" x="-139.3" y="449.4" width="90" height="18" rx="9" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp14-function-text" class="pinout-label" x="-94.3" y="458.4" fill="#222628" stroke="none">START</text>
+    </g>
+    <g id="pinout-gp15" data-gpio="15" data-source-cell="B19" data-source-value="MIC_SCK" data-anchor-x="17.2" data-anchor-y="483.8" data-interface="i2s">
+      <rect id="pinout-gp15-gpio-pill" x="-34.3" y="474.8" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp15-gpio-text" class="pinout-label" x="-16.3" y="483.8" fill="#222628" stroke="none">GP15</text>
+      <rect id="pinout-gp15-function-pill" x="-139.3" y="474.8" width="90" height="18" rx="9" fill="#6FAEF2" stroke="none" />
+      <text id="pinout-gp15-function-text" class="pinout-label" x="-94.3" y="483.8" fill="#222628" stroke="none">MIC SCK</text>
+    </g>
+    <g id="pinout-gp16" data-gpio="16" data-source-cell="B20" data-source-value="MIC_WS" data-anchor-x="17.2" data-anchor-y="509.2" data-interface="i2s">
+      <rect id="pinout-gp16-gpio-pill" x="-34.3" y="500.2" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp16-gpio-text" class="pinout-label" x="-16.3" y="509.2" fill="#222628" stroke="none">GP16</text>
+      <rect id="pinout-gp16-function-pill" x="-139.3" y="500.2" width="90" height="18" rx="9" fill="#6FAEF2" stroke="none" />
+      <text id="pinout-gp16-function-text" class="pinout-label" x="-94.3" y="509.2" fill="#222628" stroke="none">MIC WS</text>
+    </g>
+    <g id="pinout-gp17" data-gpio="17" data-source-cell="B21" data-source-value="MIC_SD" data-anchor-x="17.2" data-anchor-y="534.6" data-interface="i2s">
+      <rect id="pinout-gp17-gpio-pill" x="-34.3" y="525.6" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp17-gpio-text" class="pinout-label" x="-16.3" y="534.6" fill="#222628" stroke="none">GP17</text>
+      <rect id="pinout-gp17-function-pill" x="-139.3" y="525.6" width="90" height="18" rx="9" fill="#6FAEF2" stroke="none" />
+      <text id="pinout-gp17-function-text" class="pinout-label" x="-94.3" y="534.6" fill="#222628" stroke="none">MIC SD</text>
+    </g>
+    <g id="pinout-gp18" data-gpio="18" data-source-cell="B22" data-source-value="PAGE" data-anchor-x="212.8" data-anchor-y="534.6" data-interface="system">
+      <rect id="pinout-gp18-gpio-pill" x="228.3" y="525.6" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp18-gpio-text" class="pinout-label" x="246.3" y="534.6" fill="#222628" stroke="none">GP18</text>
+      <rect id="pinout-gp18-function-pill" x="279.3" y="525.6" width="90" height="18" rx="9" fill="#FFB45C" stroke="none" />
+      <text id="pinout-gp18-function-text" class="pinout-label" x="324.3" y="534.6" fill="#222628" stroke="none">VMU PAGE</text>
+    </g>
+    <g id="pinout-gp19" data-gpio="19" data-source-cell="B23" data-source-value="TURBO" data-anchor-x="212.8" data-anchor-y="509.2" data-interface="system">
+      <rect id="pinout-gp19-gpio-pill" x="228.3" y="500.2" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp19-gpio-text" class="pinout-label" x="246.3" y="509.2" fill="#222628" stroke="none">GP19</text>
+      <rect id="pinout-gp19-function-pill" x="279.3" y="500.2" width="90" height="18" rx="9" fill="#FFB45C" stroke="none" />
+      <text id="pinout-gp19-function-text" class="pinout-label" x="324.3" y="509.2" fill="#222628" stroke="none">TURBO</text>
+    </g>
+    <g id="pinout-gp20" data-gpio="20" data-source-cell="B24" data-source-value="INPUT_ACT" data-anchor-x="212.8" data-anchor-y="483.8" data-interface="system">
+      <rect id="pinout-gp20-gpio-pill" x="228.3" y="474.8" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp20-gpio-text" class="pinout-label" x="246.3" y="483.8" fill="#222628" stroke="none">GP20</text>
+      <rect id="pinout-gp20-function-pill" x="279.3" y="474.8" width="90" height="18" rx="9" fill="#FFB45C" stroke="none" />
+      <text id="pinout-gp20-function-text" class="pinout-label" x="324.3" y="483.8" fill="#222628" stroke="none">INPUT ACT</text>
+    </g>
+    <g id="pinout-gp21" data-gpio="21" data-source-cell="B25" data-source-value="RUMBLE_PWM" data-anchor-x="212.8" data-anchor-y="458.4" data-interface="pwm">
+      <rect id="pinout-gp21-gpio-pill" x="228.3" y="449.4" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp21-gpio-text" class="pinout-label" x="246.3" y="458.4" fill="#222628" stroke="none">GP21</text>
+      <rect id="pinout-gp21-function-pill" x="279.3" y="449.4" width="90" height="18" rx="9" fill="#FBD93F" stroke="none" />
+      <text id="pinout-gp21-function-text" class="pinout-label" x="324.3" y="458.4" fill="#222628" stroke="none">RUMBLE</text>
+    </g>
+    <g id="pinout-gp22" data-gpio="22" data-source-cell="B26" data-source-value="BUZZER" data-anchor-x="212.8" data-anchor-y="433" data-interface="pwm">
+      <rect id="pinout-gp22-gpio-pill" x="228.3" y="424" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp22-gpio-text" class="pinout-label" x="246.3" y="433" fill="#222628" stroke="none">GP22</text>
+      <rect id="pinout-gp22-function-pill" x="279.3" y="424" width="90" height="18" rx="9" fill="#FBD93F" stroke="none" />
+      <text id="pinout-gp22-function-text" class="pinout-label" x="324.3" y="433" fill="#222628" stroke="none">BUZZER</text>
+    </g>
+    <g id="pinout-gp24" data-gpio="24" data-source-cell="B28" data-source-value="I2C_RTC_SDA" data-anchor-x="212.8" data-anchor-y="382.2" data-interface="i2c">
+      <rect id="pinout-gp24-gpio-pill" x="228.3" y="373.2" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp24-gpio-text" class="pinout-label" x="246.3" y="382.2" fill="#222628" stroke="none">GP24</text>
+      <rect id="pinout-gp24-function-pill" x="279.3" y="373.2" width="90" height="18" rx="9" fill="#7DD6F5" stroke="none" />
+      <text id="pinout-gp24-function-text" class="pinout-label" x="324.3" y="382.20001" fill="#222628" stroke="none">I2C SDA</text>
+    </g>
+    <g id="pinout-gp25" data-gpio="25" data-source-cell="B29" data-source-value="I2C_RTC_SCL" data-anchor-x="212.8" data-anchor-y="356.8" data-interface="i2c">
+      <rect id="pinout-gp25-gpio-pill" x="228.3" y="347.8" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp25-gpio-text" class="pinout-label" x="246.3" y="356.8" fill="#222628" stroke="none">GP25</text>
+      <rect id="pinout-gp25-function-pill" x="279.3" y="347.8" width="90" height="18" rx="9" fill="#7DD6F5" stroke="none" />
+      <text id="pinout-gp25-function-text" class="pinout-label" x="324.3" y="356.79999" fill="#222628" stroke="none">I2C SCL</text>
+    </g>
+    <g id="pinout-gp26" data-gpio="26" data-source-cell="B30" data-source-value="SX" data-anchor-x="212.8" data-anchor-y="306" data-interface="adc">
+      <rect id="pinout-gp26-gpio-pill" x="228.3" y="297" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp26-gpio-text" class="pinout-label" x="246.3" y="306" fill="#222628" stroke="none">GP26</text>
+      <rect id="pinout-gp26-function-pill" x="279.3" y="297" width="90" height="18" rx="9" fill="#218A5C" stroke="none" />
+      <text id="pinout-gp26-function-text" class="pinout-label" x="324.3" y="306" fill="#FFFFFF" stroke="none">STICK X</text>
+    </g>
+    <g id="pinout-gp27" data-gpio="27" data-source-cell="B31" data-source-value="SY" data-anchor-x="212.8" data-anchor-y="280.6" data-interface="adc">
+      <rect id="pinout-gp27-gpio-pill" x="228.3" y="271.6" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp27-gpio-text" class="pinout-label" x="246.3" y="280.6" fill="#222628" stroke="none">GP27</text>
+      <rect id="pinout-gp27-function-pill" x="279.3" y="271.6" width="90" height="18" rx="9" fill="#218A5C" stroke="none" />
+      <text id="pinout-gp27-function-text" class="pinout-label" x="324.3" y="280.6" fill="#FFFFFF" stroke="none">STICK Y</text>
+    </g>
+    <g id="pinout-gp28" data-gpio="28" data-source-cell="B32" data-source-value="TL" data-anchor-x="212.8" data-anchor-y="255.2" data-interface="adc">
+      <rect id="pinout-gp28-gpio-pill" x="228.3" y="246.2" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp28-gpio-text" class="pinout-label" x="246.3" y="255.2" fill="#222628" stroke="none">GP28</text>
+      <rect id="pinout-gp28-function-pill" x="279.3" y="246.2" width="90" height="18" rx="9" fill="#218A5C" stroke="none" />
+      <text id="pinout-gp28-function-text" class="pinout-label" x="324.3" y="255.2" fill="#FFFFFF" stroke="none">TRIGGER L</text>
+    </g>
+    <g id="pinout-gp29" data-gpio="29" data-source-cell="B33" data-source-value="TR" data-anchor-x="212.8" data-anchor-y="229.8" data-interface="adc">
+      <rect id="pinout-gp29-gpio-pill" x="228.3" y="220.8" width="36" height="18" rx="9" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp29-gpio-text" class="pinout-label" x="246.3" y="229.8" fill="#222628" stroke="none">GP29</text>
+      <rect id="pinout-gp29-function-pill" x="279.3" y="220.8" width="90" height="18" rx="9" fill="#218A5C" stroke="none" />
+      <text id="pinout-gp29-function-text" class="pinout-label" x="324.3" y="229.8" fill="#FFFFFF" stroke="none">TRIGGER R</text>
+    </g>
+    <g id="pinout-ground-0" data-interface="ground" data-anchor-x="17.2" data-anchor-y="179">
+      <rect id="pinout-ground-0-pill" x="-139.3" y="170" width="90" height="18" rx="9" fill="#505457" stroke="none" />
+      <text id="pinout-ground-0-text" class="pinout-label" x="-94.3" y="179" fill="#FFFFFF" stroke="none">GND</text>
+    </g>
+    <g id="pinout-ground-1" data-interface="ground" data-anchor-x="17.2" data-anchor-y="407.6">
+      <rect id="pinout-ground-1-pill" x="-139.3" y="398.6" width="90" height="18" rx="9" fill="#505457" stroke="none" />
+      <text id="pinout-ground-1-text" class="pinout-label" x="-94.3" y="407.6" fill="#FFFFFF" stroke="none">GND</text>
+    </g>
+    <g id="pinout-ground-2" data-interface="ground" data-anchor-x="212.8" data-anchor-y="331.4">
+      <rect id="pinout-ground-2-pill" x="279.3" y="322.4" width="90" height="18" rx="9" fill="#505457" stroke="none" />
+      <text id="pinout-ground-2-text" class="pinout-label" x="324.3" y="331.4" fill="#FFFFFF" stroke="none">GND</text>
+    </g>
+    <g id="pinout-5v" data-interface="power" data-anchor-x="212.8" data-anchor-y="77.4" data-board-pin="VIN">
+      <rect id="pinout-5v-pill" x="279.3" y="68.4" width="90" height="18" rx="9" fill="#FA6A62" stroke="none" />
+      <text id="pinout-5v-text" class="pinout-label" x="324.3" y="77.4" fill="#222628" stroke="none">+5V (INPUT)</text>
+    </g>
+    <g id="pinout-3v3" data-interface="power" data-anchor-x="212.8" data-anchor-y="153.6" data-board-pin="3V3">
+      <rect id="pinout-3v3-pill" x="279.3" y="144.6" width="90" height="18" rx="9" fill="#FA6A62" stroke="none" />
+      <text id="pinout-3v3-text" class="pinout-label" x="324.3" y="153.6" fill="#222628" stroke="none">+3V3 (OUTPUT)</text>
+    </g>
+    
+  <g id="pinout-ground-3" data-interface="ground" data-anchor-x="212.8" data-anchor-y="102.8" data-board-pin="GND">
+      <rect id="pinout-ground-3-pill" x="279.3" y="93.8" width="90" height="18" rx="9" fill="#505457" stroke="none" />
+      <text id="pinout-ground-3-text" class="pinout-label" x="324.3" y="102.8" fill="#FFFFFF" stroke="none">GND</text>
+    </g>
+    <g id="pinout-en" data-interface="system" data-anchor-x="212.8" data-anchor-y="128.2" data-board-pin="EN">
+      <rect id="pinout-en-pill" x="279.3" y="119.19999999999999" width="90" height="18" rx="9" fill="#FFB45C" stroke="none" />
+      <text id="pinout-en-text" class="pinout-label" x="324.3" y="128.2" fill="#222628" stroke="none">EN</text>
+    </g>
+    <g id="pinout-ground-4" data-interface="ground" data-anchor-x="212.8" data-anchor-y="179" data-board-pin="GND">
+      <rect id="pinout-ground-4-pill" x="279.3" y="170" width="90" height="18" rx="9" fill="#505457" stroke="none" />
+      <text id="pinout-ground-4-text" class="pinout-label" x="324.3" y="179" fill="#FFFFFF" stroke="none">GND</text>
+    </g>
+    <g id="pinout-reset" data-interface="system" data-anchor-x="212.8" data-anchor-y="204.4" data-board-pin="RUN">
+      <rect id="pinout-reset-pill" x="279.3" y="195.4" width="90" height="18" rx="9" fill="#FFB45C" stroke="none" />
+      <text id="pinout-reset-text" class="pinout-label" x="324.3" y="204.4" fill="#222628" stroke="none">RESET</text>
+    </g>
+    </g>
+</svg>

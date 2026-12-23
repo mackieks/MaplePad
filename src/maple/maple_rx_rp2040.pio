@@ -1,0 +1,68 @@
+;
+; Maple bus receiver derived solely from Pico2Maple's maple_rx.pio
+; Copyright (c) 2024 Colin Luoma
+;
+; RP2040 adaptation: full GPIO reads are reduced to the two configured input
+; pins through OSR because RP2040 does not provide RP2350 IN_COUNT masking
+;
+
+.program maple_rx
+
+start:
+    wait 1 pin 0
+    wait 1 pin 1
+    mov x, pins
+    mov osr, x
+    out x, 2
+loop:
+    mov y, pins
+    mov osr, y
+    out y, 2
+    jmp x!=y check_val
+mid_loop:
+    mov x, y
+    jmp loop
+
+check_val:
+    jmp !x mid_loop
+    jmp y-- not_zero
+    set x, 0
+    jmp send_zero
+not_zero:
+    jmp y-- not_one
+    set x, 1
+    jmp send_one
+not_one:
+    jmp y-- not_two
+    set x, 2
+    jmp send_one
+not_two:
+    set x, 3
+    jmp loop
+
+send_zero:
+    set y, 0
+    jmp send_bit
+send_one:
+    set y, 1
+send_bit:
+    in y, 1
+    jmp loop
+
+% c-sdk {
+static inline void maple_rx_program_init(PIO pio, uint sm, uint offset,
+                                         uint pin, float clock_div) {
+    pio_sm_set_consecutive_pindirs(pio, sm, pin, 2, false);
+
+    pio_sm_config config = maple_rx_program_get_default_config(offset);
+    sm_config_set_in_pins(&config, pin);
+    sm_config_set_jmp_pin(&config, pin);
+    sm_config_set_in_shift(&config, false, true, 8);
+    sm_config_set_out_shift(&config, true, false, 32);
+    sm_config_set_fifo_join(&config, PIO_FIFO_JOIN_RX);
+    sm_config_set_clkdiv(&config, clock_div);
+
+    pio_sm_init(pio, sm, offset, &config);
+    // transport enables RX after the shared instruction memory is loaded
+}
+%}

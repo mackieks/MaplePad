@@ -1,0 +1,187 @@
+/* maple red, the old mdBook theme's accent, for links, the active sidebar item and buttons.
+   Dark mode uses #ff7770; light mode a deeper #d0443c, which still reads at 4.6:1 on white */
+:root {
+  --vp-c-brand-1: #d0443c;
+  --vp-c-brand-2: #b33a33;
+  --vp-c-brand-3: #d0443c;
+  --vp-c-brand-soft: rgb(208 68 60 / 14%);
+}
+
+.dark {
+  --vp-c-brand-1: #ff7770;
+  --vp-c-brand-2: #ffa59f;
+  --vp-c-brand-3: #d0443c;
+  --vp-c-brand-soft: rgb(255 119 112 / 16%);
+}
+
+/* a heading's # appears only when the pointer is on it, left of the heading, not on the heading text */
+.vp-doc :is(h1, h2, h3, h4, h5, h6) .header-anchor:not(:hover):not(:focus-visible) {
+  opacity: 0;
+}
+
+/* exported OLED screenshots are exact 3x pixel art; keep them crisp if a narrow screen shrinks them */
+img[src*="/images/color-"],
+img[src*="/images/mono-"] {
+  image-rendering: pixelated;
+}
+
+/* menu screenshot rows: side by side, wrapping onto new rows on narrow screens */
+.menu-screens {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 24px 0;
+}
+
+/* a row of exactly three shrinks its images instead of wrapping the third one */
+.menu-screens:has(> img:nth-of-type(3):last-of-type) {
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.menu-screens:has(> img:nth-of-type(3):last-of-type) > img {
+  min-width: 0;
+  height: auto;
+}
+
+/* color screenshots at exactly 2x (96x64 native), so their pixels stay even */
+.menu-screens:has(> img:nth-of-type(3):last-of-type) > img[src*="/images/color-"] {
+  width: 192px;
+}
+
+/* Device Identity: one collapsible section per controller personality, text beside its images */
+.controller-personality > summary {
+  cursor: pointer;
+  padding: 10px 0;
+}
+
+.controller-personality > summary::marker {
+  color: var(--vp-c-brand-1);
+}
+
+.vp-doc .controller-personality > summary > :is(h2, h3, h4) {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 16px;
+  /* clear the fixed top bar when theme/index.ts scrolls a newly opened section into view */
+  scroll-margin-top: calc(var(--vp-nav-height) + 24px);
+}
+
+/* a click on the heading text toggles the section; the # left of the arrow links to it */
+.vp-doc .controller-personality > summary .header-anchor {
+  top: 0;
+  margin-left: -2.2em;
+}
+
+/* a callout about one option sits between the option lists, indented to the option's text */
+.controller-options > :not(ul, ol) {
+  margin-inline-start: 30px;
+}
+
+.vp-doc .controller-personality + hr {
+  margin: 12px 0;
+}
+
+.device-identity-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
+  grid-template-areas: "text images";
+  gap: 24px;
+  margin-bottom: 3em;
+}
+
+.device-identity-images {
+  grid-area: images;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.device-identity-images img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.device-identity-text {
+  grid-area: text;
+  min-width: 0;
+}
+
+.device-identity-text > :first-child {
+  margin-top: 0;
+}
+
+@media (max-width: 900px) {
+  .device-identity-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "images" "text";
+  }
+
+  .device-identity-images img {
+    max-width: min(100%, 300px);
+  }
+}
+
+/* NOTE callouts are green */
+:root {
+  --vp-custom-block-note-bg: var(--vp-c-green-soft);
+  --vp-custom-block-note-code-bg: var(--vp-c-green-soft);
+}
+
+/* Section table of contents: <div class="toc-cards"> around a nested list of links */
+.vp-doc .toc-cards ul { list-style: none; padding: 0; margin: 0; }
+.vp-doc .toc-cards > ul { display: grid; gap: 12px; margin-top: 16px; }
+.vp-doc .toc-cards > ul > li {
+  margin: 0;
+  padding: 14px 18px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  transition: border-color 0.2s;
+}
+.vp-doc .toc-cards > ul > li:hover { border-color: var(--vp-c-brand-1); }
+.vp-doc .toc-cards a { text-decoration: none; }
+.vp-doc .toc-cards > ul > li > a { font-weight: 600; }
+.vp-doc .toc-cards li ul { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.vp-doc .toc-cards li li { margin: 0; }
+.vp-doc .toc-cards li li a {
+  display: block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--vp-c-default-soft);
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+.vp-doc .toc-cards li li a:hover { background: var(--vp-c-brand-soft); }
+
+/* Photos in one equal-height row filling the column: <div class="image-row"> around <img>s.
+   theme/index.ts sets each image's flex-grow to its aspect ratio. */
+.vp-doc .image-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin: 16px 0 32px;
+}
+.vp-doc .image-row p { display: contents; }
+.vp-doc .image-row img {
+  flex: 1 1 0;
+  min-width: 0;
+  width: 0;
+  height: auto;
+  margin: 0;
+}
+
+/* dark-only site: the "..." extra menu holds only the (hidden) appearance switch, so it opens an empty pill */
+.VPNavBarExtra,
+.VPNavBarAppearance,
+.VPNavScreenAppearance {
+  display: none !important;
+}

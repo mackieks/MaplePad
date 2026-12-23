@@ -1,0 +1,1030 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:ns2="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="2764" height="1940" viewBox="-221 0 1382 970" role="img" aria-labelledby="title description" version="1.1" id="svg354" inkscape:version="1.4 (86a8ad7, 2024-10-11)">
+  <ns2:namedview id="namedview354" pagecolor="#ffffff" bordercolor="#666666" borderopacity="1.0" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="0.49842382" inkscape:cx="255.80639" inkscape:cy="797.51405" inkscape:window-width="1347" inkscape:window-height="1161" inkscape:window-x="-7" inkscape:window-y="0" inkscape:window-maximized="0" inkscape:current-layer="silk-markings" />
+  <title id="title">MaplePad PantherDC pinout: weact-rp2350b-dual-row-pantherdc</title>
+  <desc id="description">MaplePad PantherDC pinout, following maplepad 2 pinout-merged.xlsx. Derived from weact-rp2350b-dual-row-pinout.svg. This wiring differs from current firmware board.h.</desc>
+  <defs id="defs1">
+    <style id="style1">.pcb { fill: #20262c; }
+.chip { fill: #101417; }
+.metal { fill: #aeb8c1; }
+.silk { fill: #f1f3f0; }
+.gold { fill: #c9ad6a; }
+.label { fill: #f1f3f0; font-family: 'AvantGarde LT Book', sans-serif; font-weight: bold; }</style>
+    <mask id="holes" maskUnits="userSpaceOnUse" x="0" y="0" width="470" height="479.01">
+      <path fill="white" fill-rule="evenodd" d="M 0 0 H 470 V 490 H 0 Z M 19 33 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 33 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 33 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 33 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 61.05 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 61.05 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 61.05 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 61.05 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 89.1 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 89.1 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 89.1 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 89.1 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 117.15 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 117.15 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 117.15 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 117.15 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 145.2 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 145.2 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 145.2 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 145.2 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 173.25 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 173.25 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 173.25 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 173.25 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 201.3 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 201.3 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 201.3 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 201.3 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 229.35 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 229.35 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 229.35 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 229.35 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 257.4 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 257.4 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 257.4 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 257.4 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 285.45 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 285.45 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 285.45 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 285.45 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 313.5 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 313.5 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 313.5 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 313.5 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 341.55 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 341.55 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 341.55 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 341.55 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 369.6 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 369.6 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 369.6 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 369.6 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 397.65 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 397.65 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 397.65 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 397.65 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 19 425.7 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 48 425.7 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 410 425.7 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 439 425.7 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 100 356 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 129 356 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 158 356 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z M 187 356 a 6 6 0 1 0 12 0 a 6 6 0 1 0 -12 0 Z" id="path1" />
+    </mask>
+    <clipPath id="board-edge">
+      <rect x="10" y="14" width="450" height="455.01" rx="1" id="rect1" />
+    </clipPath>
+    <style id="pinout-style">.pinout-label { font-family: 'AvantGarde LT Book', sans-serif; font-size: 16px; font-weight: bold; text-anchor: middle; dominant-baseline: central; } .pinout-connector { fill: none; stroke: #8A9092; stroke-width: 3.2; stroke-linejoin: round; stroke-linecap: round; }</style>
+    <mask id="pinout-connector-mask" maskUnits="userSpaceOnUse" x="-221" y="0" width="1382" height="970">
+      <rect x="-221" y="0" width="1382" height="970" fill="white" />
+      <g transform="scale(2)">
+        <g transform="translate(0,-1.0640143)">
+          <circle cx="25.0" cy="33" r="6" fill="black" />
+          <circle cx="54.0" cy="33" r="6" fill="black" />
+          <circle cx="416.0" cy="33" r="6" fill="black" />
+          <circle cx="445.0" cy="33" r="6" fill="black" />
+          <circle cx="25.0" cy="61.05" r="6" fill="black" />
+          <circle cx="54.0" cy="61.05" r="6" fill="black" />
+          <circle cx="416.0" cy="61.05" r="6" fill="black" />
+          <circle cx="445.0" cy="61.05" r="6" fill="black" />
+          <circle cx="25.0" cy="89.1" r="6" fill="black" />
+          <circle cx="54.0" cy="89.1" r="6" fill="black" />
+          <circle cx="416.0" cy="89.1" r="6" fill="black" />
+          <circle cx="445.0" cy="89.1" r="6" fill="black" />
+          <circle cx="25.0" cy="117.15" r="6" fill="black" />
+          <circle cx="54.0" cy="117.15" r="6" fill="black" />
+          <circle cx="416.0" cy="117.15" r="6" fill="black" />
+          <circle cx="445.0" cy="117.15" r="6" fill="black" />
+          <circle cx="25.0" cy="145.2" r="6" fill="black" />
+          <circle cx="54.0" cy="145.2" r="6" fill="black" />
+          <circle cx="416.0" cy="145.2" r="6" fill="black" />
+          <circle cx="445.0" cy="145.2" r="6" fill="black" />
+          <circle cx="25.0" cy="173.25" r="6" fill="black" />
+          <circle cx="54.0" cy="173.25" r="6" fill="black" />
+          <circle cx="416.0" cy="173.25" r="6" fill="black" />
+          <circle cx="445.0" cy="173.25" r="6" fill="black" />
+          <circle cx="25.0" cy="201.3" r="6" fill="black" />
+          <circle cx="54.0" cy="201.3" r="6" fill="black" />
+          <circle cx="416.0" cy="201.3" r="6" fill="black" />
+          <circle cx="445.0" cy="201.3" r="6" fill="black" />
+          <circle cx="25.0" cy="229.35" r="6" fill="black" />
+          <circle cx="54.0" cy="229.35" r="6" fill="black" />
+          <circle cx="416.0" cy="229.35" r="6" fill="black" />
+          <circle cx="445.0" cy="229.35" r="6" fill="black" />
+          <circle cx="25.0" cy="257.4" r="6" fill="black" />
+          <circle cx="54.0" cy="257.4" r="6" fill="black" />
+          <circle cx="416.0" cy="257.4" r="6" fill="black" />
+          <circle cx="445.0" cy="257.4" r="6" fill="black" />
+          <circle cx="25.0" cy="285.45" r="6" fill="black" />
+          <circle cx="54.0" cy="285.45" r="6" fill="black" />
+          <circle cx="416.0" cy="285.45" r="6" fill="black" />
+          <circle cx="445.0" cy="285.45" r="6" fill="black" />
+          <circle cx="25.0" cy="313.5" r="6" fill="black" />
+          <circle cx="54.0" cy="313.5" r="6" fill="black" />
+          <circle cx="416.0" cy="313.5" r="6" fill="black" />
+          <circle cx="445.0" cy="313.5" r="6" fill="black" />
+          <circle cx="25.0" cy="341.55" r="6" fill="black" />
+          <circle cx="54.0" cy="341.55" r="6" fill="black" />
+          <circle cx="416.0" cy="341.55" r="6" fill="black" />
+          <circle cx="445.0" cy="341.55" r="6" fill="black" />
+          <circle cx="25.0" cy="369.6" r="6" fill="black" />
+          <circle cx="54.0" cy="369.6" r="6" fill="black" />
+          <circle cx="416.0" cy="369.6" r="6" fill="black" />
+          <circle cx="445.0" cy="369.6" r="6" fill="black" />
+          <circle cx="25.0" cy="397.65" r="6" fill="black" />
+          <circle cx="54.0" cy="397.65" r="6" fill="black" />
+          <circle cx="416.0" cy="397.65" r="6" fill="black" />
+          <circle cx="445.0" cy="397.65" r="6" fill="black" />
+          <circle cx="25.0" cy="425.7" r="6" fill="black" />
+          <circle cx="54.0" cy="425.7" r="6" fill="black" />
+          <circle cx="416.0" cy="425.7" r="6" fill="black" />
+          <circle cx="445.0" cy="425.7" r="6" fill="black" />
+          <circle cx="106.0" cy="356" r="6" fill="black" />
+          <circle cx="135.0" cy="356" r="6" fill="black" />
+          <circle cx="164.0" cy="356" r="6" fill="black" />
+          <circle cx="193.0" cy="356" r="6" fill="black" />
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <g id="board-base-scaled" transform="scale(2)">
+    <g mask="url(#holes)" clip-path="url(#board-edge)" id="pinout-board-base" transform="translate(0,-1.0640143)">
+      <g id="board" inkscape:groupmode="layer" inkscape:label="board">
+        <rect class="pcb" x="10" y="14" width="450" height="455.01001" rx="1" id="rect2" /><rect id="board-rim" x="10" y="14" width="450" height="455.01001" rx="1" fill="none" stroke="#5d636b" stroke-width="4.4" />
+      </g>
+    </g>
+  </g>
+  <g id="pinout-connectors" inkscape:groupmode="layer" inkscape:label="Pinout connectors" mask="url(#pinout-connector-mask)">
+    <path id="pinout-left-1-line" class="pinout-connector" data-label-group="pinout-left-1" d="M 108 63.871971 L 108 91.921971 L -65.6 91.921971" />
+    <path id="pinout-left-2-line" class="pinout-connector" data-label-group="pinout-left-2" d="M 50 119.971971 L -65.6 119.971971" />
+    <path id="pinout-left-3-line" class="pinout-connector" data-label-group="pinout-left-3" d="M 108 119.971971 L 108 148.021971 L -65.6 148.021971" />
+    <path id="pinout-gp0-line" class="pinout-connector" data-label-group="pinout-gp0" d="M 108 176.071971 L 108 204.121971 L 7 204.121971 M -50.6 204.121971 L -65.6 204.121971" />
+    <path id="pinout-gp1-line" class="pinout-connector" data-label-group="pinout-gp1" d="M 50 232.171971 L 7 232.171971 M -50.6 232.171971 L -65.6 232.171971" />
+    <path id="pinout-gp2-line" class="pinout-connector" data-label-group="pinout-gp2" d="M 108 232.171971 L 108 260.221971 L 7 260.221971 M -50.6 260.221971 L -65.6 260.221971" />
+    <path id="pinout-gp3-line" class="pinout-connector" data-label-group="pinout-gp3" d="M 50 288.271971 L 7 288.271971 M -50.6 288.271971 L -65.6 288.271971" />
+    <path id="pinout-gp4-line" class="pinout-connector" data-label-group="pinout-gp4" d="M 108 288.271971 L 108 316.321971 L 7 316.321971 M -50.6 316.321971 L -65.6 316.321971" />
+    <path id="pinout-gp5-line" class="pinout-connector" data-label-group="pinout-gp5" d="M 50 344.371971 L 7 344.371971 M -50.6 344.371971 L -65.6 344.371971" />
+    <path id="pinout-gp6-line" class="pinout-connector" data-label-group="pinout-gp6" d="M 108 344.371971 L 108 372.421971 L 7 372.421971 M -50.6 372.421971 L -65.6 372.421971" />
+    <path id="pinout-gp7-line" class="pinout-connector" data-label-group="pinout-gp7" d="M 50 400.471971 L 7 400.471971 M -50.6 400.471971 L -65.6 400.471971" />
+    <path id="pinout-gp8-line" class="pinout-connector" data-label-group="pinout-gp8" d="M 108 400.471971 L 108 428.521971 L 7 428.521971 M -50.6 428.521971 L -65.6 428.521971" />
+    <path id="pinout-gp9-line" class="pinout-connector" data-label-group="pinout-gp9" d="M 50 456.571971 L 7 456.571971 M -50.6 456.571971 L -65.6 456.571971" />
+    <path id="pinout-gp10-line" class="pinout-connector" data-label-group="pinout-gp10" d="M 108 456.571971 L 108 484.62197100000003 L 7 484.62197100000003 M -50.6 484.62197100000003 L -65.6 484.62197100000003" />
+    <path id="pinout-gp11-line" class="pinout-connector" data-label-group="pinout-gp11" d="M 50 512.671971 L 7 512.671971 M -50.6 512.671971 L -65.6 512.671971" />
+    <path id="pinout-gp12-line" class="pinout-connector" data-label-group="pinout-gp12" d="M 108 512.671971 L 108 540.7219709999999 L 7 540.7219709999999 M -50.6 540.7219709999999 L -65.6 540.7219709999999" />
+    <path id="pinout-gp13-line" class="pinout-connector" data-label-group="pinout-gp13" d="M 50 568.771971 L 7 568.771971 M -50.6 568.771971 L -65.6 568.771971" />
+    <path id="pinout-gp14-line" class="pinout-connector" data-label-group="pinout-gp14" d="M 108 568.771971 L 108 596.821971 L 7 596.821971 M -50.6 596.821971 L -65.6 596.821971" />
+    <path id="pinout-gp15-line" class="pinout-connector" data-label-group="pinout-gp15" d="M 50 624.871971 L 7 624.871971 M -50.6 624.871971 L -65.6 624.871971" />
+    <path id="pinout-gp16-line" class="pinout-connector" data-label-group="pinout-gp16" d="M 108 624.871971 L 108 652.921971 L 7 652.921971 M -50.6 652.921971 L -65.6 652.921971" />
+    <path id="pinout-gp17-line" class="pinout-connector" data-label-group="pinout-gp17" d="M 50 680.971971 L 7 680.971971 M -50.6 680.971971 L -65.6 680.971971" />
+    <path id="pinout-gp18-line" class="pinout-connector" data-label-group="pinout-gp18" d="M 108 680.971971 L 108 709.021971 L 7 709.021971 M -50.6 709.021971 L -65.6 709.021971" />
+    <path id="pinout-gp19-line" class="pinout-connector" data-label-group="pinout-gp19" d="M 50 737.071971 L 7 737.071971 M -50.6 737.071971 L -65.6 737.071971" />
+    <path id="pinout-gp20-line" class="pinout-connector" data-label-group="pinout-gp20" d="M 108 737.071971 L 108 765.1219709999999 L 7 765.1219709999999 M -50.6 765.1219709999999 L -65.6 765.1219709999999" />
+    <path id="pinout-gp21-line" class="pinout-connector" data-label-group="pinout-gp21" d="M 50 793.171971 L 7 793.171971 M -50.6 793.171971 L -65.6 793.171971" />
+    <path id="pinout-gp22-line" class="pinout-connector" data-label-group="pinout-gp22" d="M 108 793.171971 L 108 821.2219709999999 L 7 821.2219709999999 M -50.6 821.2219709999999 L -65.6 821.2219709999999" />
+    <path id="pinout-gp23-line" class="pinout-connector" data-label-group="pinout-gp23" d="M 50 849.271971 L 7 849.271971 M -50.6 849.271971 L -65.6 849.271971" />
+    <path id="pinout-gp24-line" class="pinout-connector" data-label-group="pinout-gp24" d="M 108 849.271971 L 108 877.321971 L 7 877.321971 M -50.6 877.321971 L -65.6 877.321971" />
+    <path id="pinout-right-0-line" class="pinout-connector" data-label-group="pinout-right-0" d="M 890 63.871971 L 1005.6 63.871971" />
+    <path id="pinout-right-1-line" class="pinout-connector" data-label-group="pinout-right-1" d="M 832 63.871971 L 832 91.921971 L 1005.6 91.921971" />
+    <path id="pinout-right-2-line" class="pinout-connector" data-label-group="pinout-right-2" d="M 890 119.971971 L 1005.6 119.971971" />
+    <path id="pinout-right-3-line" class="pinout-connector" data-label-group="pinout-right-3" d="M 832 119.971971 L 832 148.021971 L 1005.6 148.021971" />
+    <path id="pinout-right-4-line" class="pinout-connector" data-label-group="pinout-right-4" d="M 890 176.071971 L 1005.6 176.071971" />
+    <path id="pinout-right-5-line" class="pinout-connector" data-label-group="pinout-right-5" d="M 832 176.071971 L 832 204.121971 L 1005.6 204.121971" />
+    <path id="pinout-right-6-line" class="pinout-connector" data-label-group="pinout-right-6" d="M 890 232.171971 L 1005.6 232.171971" />
+    <path id="pinout-gp45-line" class="pinout-connector" data-label-group="pinout-gp45" d="M 832 288.271971 L 832 316.321971 L 933 316.321971 M 990.6 316.321971 L 1005.6 316.321971" />
+    <path id="pinout-gp44-line" class="pinout-connector" data-label-group="pinout-gp44" d="M 890 344.371971 L 933 344.371971 M 990.6 344.371971 L 1005.6 344.371971" />
+    <path id="pinout-gp43-line" class="pinout-connector" data-label-group="pinout-gp43" d="M 832 344.371971 L 832 372.421971 L 933 372.421971 M 990.6 372.421971 L 1005.6 372.421971" />
+    <path id="pinout-gp42-line" class="pinout-connector" data-label-group="pinout-gp42" d="M 890 400.471971 L 933 400.471971 M 990.6 400.471971 L 1005.6 400.471971" />
+    <path id="pinout-gp41-line" class="pinout-connector" data-label-group="pinout-gp41" d="M 832 400.471971 L 832 428.521971 L 933 428.521971 M 990.6 428.521971 L 1005.6 428.521971" />
+    <path id="pinout-gp40-line" class="pinout-connector" data-label-group="pinout-gp40" d="M 890 456.571971 L 933 456.571971 M 990.6 456.571971 L 1005.6 456.571971" />
+    <path id="pinout-gp34-line" class="pinout-connector" data-label-group="pinout-gp34" d="M 890 624.871971 L 933 624.871971 M 990.6 624.871971 L 1005.6 624.871971" />
+    <path id="pinout-gp33-line" class="pinout-connector" data-label-group="pinout-gp33" d="M 832 624.871971 L 832 652.921971 L 933 652.921971 M 990.6 652.921971 L 1005.6 652.921971" />
+    <path id="pinout-gp32-line" class="pinout-connector" data-label-group="pinout-gp32" d="M 890 680.971971 L 933 680.971971 M 990.6 680.971971 L 1005.6 680.971971" />
+    <path id="pinout-gp31-line" class="pinout-connector" data-label-group="pinout-gp31" d="M 832 680.971971 L 832 709.021971 L 933 709.021971 M 990.6 709.021971 L 1005.6 709.021971" />
+    <path id="pinout-gp30-line" class="pinout-connector" data-label-group="pinout-gp30" d="M 890 737.071971 L 933 737.071971 M 990.6 737.071971 L 1005.6 737.071971" />
+    <path id="pinout-gp28-line" class="pinout-connector" data-label-group="pinout-gp28" d="M 890 793.171971 L 933 793.171971 M 990.6 793.171971 L 1005.6 793.171971" />
+    <path id="pinout-gp26-line" class="pinout-connector" data-label-group="pinout-gp26" d="M 890 849.271971 L 933 849.271971 M 990.6 849.271971 L 1005.6 849.271971" />
+  </g>
+  <g id="board-detail-scaled" transform="scale(2)">
+    <g mask="url(#holes)" clip-path="url(#board-edge)" id="g139" transform="translate(0,-1.0640143)">
+      <g id="headers" inkscape:groupmode="layer" inkscape:label="headers">
+        <g data-pad-center="25,33" id="g3">
+          <rect class="gold" x="16" y="24" width="18" height="18" rx="0" id="rect3" />
+        </g>
+        <g data-pad-center="54,33" id="g4">
+          <circle class="gold" cx="54" cy="33" r="9" id="circle3" />
+        </g>
+        <g data-pad-center="416,33" id="g5">
+          <rect class="gold" x="407" y="24" width="18" height="18" rx="0" id="rect4" />
+        </g>
+        <g data-pad-center="445,33" id="g6">
+          <rect class="gold" x="436" y="24" width="18" height="18" rx="0" id="rect5" />
+        </g>
+        <g data-pad-center="25,61.05" id="g7">
+          <rect class="gold" x="16" y="52.049999" width="18" height="18" rx="0" id="rect6" />
+        </g>
+        <g data-pad-center="54,61.05" id="g8">
+          <rect class="gold" x="45" y="52.049999" width="18" height="18" rx="0" id="rect7" />
+        </g>
+        <g data-pad-center="416,61.05" id="g9">
+          <circle class="gold" cx="416" cy="61.049999" r="9" id="circle8" />
+        </g>
+        <g data-pad-center="445,61.05" id="g10">
+          <rect class="gold" x="436" y="52.049999" width="18" height="18" rx="0" id="rect9" />
+        </g>
+        <g data-pad-center="25,89.1" id="g11">
+          <circle class="gold" cx="25" cy="89.099998" r="9" id="circle10" />
+        </g>
+        <g data-pad-center="54,89.1" id="g12">
+          <circle class="gold" cx="54" cy="89.099998" r="9" id="circle11" />
+        </g>
+        <g data-pad-center="416,89.1" id="g13">
+          <circle class="gold" cx="416" cy="89.099998" r="9" id="circle12" />
+        </g>
+        <g data-pad-center="445,89.1" id="g14">
+          <circle class="gold" cx="445" cy="89.099998" r="9" id="circle13" />
+        </g>
+        <g data-pad-center="25,117.15" id="g15">
+          <circle class="gold" cx="25" cy="117.15" r="9" id="circle14" />
+        </g>
+        <g data-pad-center="54,117.15" id="g16">
+          <circle class="gold" cx="54" cy="117.15" r="9" id="circle15" />
+        </g>
+        <g data-pad-center="416,117.15" id="g17">
+          <circle class="gold" cx="416" cy="117.15" r="9" id="circle16" />
+        </g>
+        <g data-pad-center="445,117.15" id="g18">
+          <circle class="gold" cx="445" cy="117.15" r="9" id="circle17" />
+        </g>
+        <g data-pad-center="25,145.2" id="g19">
+          <circle class="gold" cx="25" cy="145.2" r="9" id="circle18" />
+        </g>
+        <g data-pad-center="54,145.2" id="g20">
+          <circle class="gold" cx="54" cy="145.2" r="9" id="circle19" />
+        </g>
+        <g data-pad-center="416,145.2" id="g21">
+          <circle class="gold" cx="416" cy="145.2" r="9" id="circle20" />
+        </g>
+        <g data-pad-center="445,145.2" id="g22">
+          <circle class="gold" cx="445" cy="145.2" r="9" id="circle21" />
+        </g>
+        <g data-pad-center="25,173.25" id="g23">
+          <circle class="gold" cx="25" cy="173.25" r="9" id="circle22" />
+        </g>
+        <g data-pad-center="54,173.25" id="g24">
+          <circle class="gold" cx="54" cy="173.25" r="9" id="circle23" />
+        </g>
+        <g data-pad-center="416,173.25" id="g25">
+          <circle class="gold" cx="416" cy="173.25" r="9" id="circle24" />
+        </g>
+        <g data-pad-center="445,173.25" id="g26">
+          <circle class="gold" cx="445" cy="173.25" r="9" id="circle25" />
+        </g>
+        <g data-pad-center="25,201.3" id="g27">
+          <circle class="gold" cx="25" cy="201.3" r="9" id="circle26" />
+        </g>
+        <g data-pad-center="54,201.3" id="g28">
+          <circle class="gold" cx="54" cy="201.3" r="9" id="circle27" />
+        </g>
+        <g data-pad-center="416,201.3" id="g29">
+          <circle class="gold" cx="416" cy="201.3" r="9" id="circle28" />
+        </g>
+        <g data-pad-center="445,201.3" id="g30">
+          <circle class="gold" cx="445" cy="201.3" r="9" id="circle29" />
+        </g>
+        <g data-pad-center="25,229.35" id="g31">
+          <circle class="gold" cx="25" cy="229.35001" r="9" id="circle30" />
+        </g>
+        <g data-pad-center="54,229.35" id="g32">
+          <circle class="gold" cx="54" cy="229.35001" r="9" id="circle31" />
+        </g>
+        <g data-pad-center="416,229.35" id="g33">
+          <circle class="gold" cx="416" cy="229.35001" r="9" id="circle32" />
+        </g>
+        <g data-pad-center="445,229.35" id="g34">
+          <circle class="gold" cx="445" cy="229.35001" r="9" id="circle33" />
+        </g>
+        <g data-pad-center="25,257.4" id="g35">
+          <circle class="gold" cx="25" cy="257.39999" r="9" id="circle34" />
+        </g>
+        <g data-pad-center="54,257.4" id="g36">
+          <circle class="gold" cx="54" cy="257.39999" r="9" id="circle35" />
+        </g>
+        <g data-pad-center="416,257.4" id="g37">
+          <circle class="gold" cx="416" cy="257.39999" r="9" id="circle36" />
+        </g>
+        <g data-pad-center="445,257.4" id="g38">
+          <circle class="gold" cx="445" cy="257.39999" r="9" id="circle37" />
+        </g>
+        <g data-pad-center="25,285.45" id="g39">
+          <circle class="gold" cx="25" cy="285.45001" r="9" id="circle38" />
+        </g>
+        <g data-pad-center="54,285.45" id="g40">
+          <circle class="gold" cx="54" cy="285.45001" r="9" id="circle39" />
+        </g>
+        <g data-pad-center="416,285.45" id="g41">
+          <circle class="gold" cx="416" cy="285.45001" r="9" id="circle40" />
+        </g>
+        <g data-pad-center="445,285.45" id="g42">
+          <circle class="gold" cx="445" cy="285.45001" r="9" id="circle41" />
+        </g>
+        <g data-pad-center="25,313.5" id="g43">
+          <circle class="gold" cx="25" cy="313.5" r="9" id="circle42" />
+        </g>
+        <g data-pad-center="54,313.5" id="g44">
+          <circle class="gold" cx="54" cy="313.5" r="9" id="circle43" />
+        </g>
+        <g data-pad-center="416,313.5" id="g45">
+          <circle class="gold" cx="416" cy="313.5" r="9" id="circle44" />
+        </g>
+        <g data-pad-center="445,313.5" id="g46">
+          <circle class="gold" cx="445" cy="313.5" r="9" id="circle45" />
+        </g>
+        <g data-pad-center="25,341.55" id="g47">
+          <circle class="gold" cx="25" cy="341.54999" r="9" id="circle46" />
+        </g>
+        <g data-pad-center="54,341.55" id="g48">
+          <circle class="gold" cx="54" cy="341.54999" r="9" id="circle47" />
+        </g>
+        <g data-pad-center="416,341.55" id="g49">
+          <circle class="gold" cx="416" cy="341.54999" r="9" id="circle48" />
+        </g>
+        <g data-pad-center="445,341.55" id="g50">
+          <circle class="gold" cx="445" cy="341.54999" r="9" id="circle49" />
+        </g>
+        <g data-pad-center="25,369.6" id="g51">
+          <circle class="gold" cx="25" cy="369.60001" r="9" id="circle50" />
+        </g>
+        <g data-pad-center="54,369.6" id="g52">
+          <circle class="gold" cx="54" cy="369.60001" r="9" id="circle51" />
+        </g>
+        <g data-pad-center="416,369.6" id="g53">
+          <circle class="gold" cx="416" cy="369.60001" r="9" id="circle52" />
+        </g>
+        <g data-pad-center="445,369.6" id="g54">
+          <circle class="gold" cx="445" cy="369.60001" r="9" id="circle53" />
+        </g>
+        <g data-pad-center="25,397.65" id="g55">
+          <circle class="gold" cx="25" cy="397.64999" r="9" id="circle54" />
+        </g>
+        <g data-pad-center="54,397.65" id="g56">
+          <circle class="gold" cx="54" cy="397.64999" r="9" id="circle55" />
+        </g>
+        <g data-pad-center="416,397.65" id="g57">
+          <circle class="gold" cx="416" cy="397.64999" r="9" id="circle56" />
+        </g>
+        <g data-pad-center="445,397.65" id="g58">
+          <circle class="gold" cx="445" cy="397.64999" r="9" id="circle57" />
+        </g>
+        <g data-pad-center="25,425.7" id="g59">
+          <circle class="gold" cx="25" cy="425.70001" r="9" id="circle58" />
+        </g>
+        <g data-pad-center="54,425.7" id="g60">
+          <circle class="gold" cx="54" cy="425.70001" r="9" id="circle59" />
+        </g>
+        <g data-pad-center="416,425.7" id="g61">
+          <circle class="gold" cx="416" cy="425.70001" r="9" id="circle60" />
+        </g>
+        <g data-pad-center="445,425.7" id="g62">
+          <circle class="gold" cx="445" cy="425.70001" r="9" id="circle61" />
+        </g>
+        <g data-pad-center="106,356" id="g63">
+          <circle class="gold" cx="106" cy="356" r="9" id="circle62" />
+        </g>
+        <g data-pad-center="135,356" id="g64">
+          <circle class="gold" cx="135" cy="356" r="9" id="circle63" />
+        </g>
+        <g data-pad-center="164,356" id="g65">
+          <circle class="gold" cx="164" cy="356" r="9" id="circle64" />
+        </g>
+        <g data-pad-center="193,356" id="g66">
+          <circle class="gold" cx="193" cy="356" r="9" id="circle65" />
+        </g>
+      </g>
+      <g id="silkscreen" inkscape:groupmode="layer" inkscape:label="silkscreen">
+        <text class="label" x="33.492096" y="-36.381413" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text66">VBUS</text>
+        <text class="label" x="33.993675" y="-67.428848" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text67">5V</text>
+        <text class="label" x="379" y="36" font-size="9px" text-anchor="middle" transform="rotate(90,379,36)" id="text68">G</text>
+        <text class="label" x="395" y="36" font-size="9px" text-anchor="middle" transform="rotate(90,395,36)" id="text69">G</text>
+        <text class="label" x="61.542095" y="-36.381409" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text70">G</text>
+        <text class="label" x="62.043674" y="-67.428848" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text71">G</text>
+        <text class="label" x="379" y="64.050003" font-size="9px" text-anchor="middle" transform="rotate(90,379,64.05)" id="text72">EN</text>
+        <text class="label" x="395" y="64.050003" font-size="9px" text-anchor="middle" transform="rotate(90,395,64.05)" id="text73">G</text>
+        <text class="label" x="89.592094" y="-36.381416" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text74">REF</text>
+        <text class="label" x="90.093674" y="-67.428848" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text75">0</text>
+        <text class="label" x="379" y="92.099998" font-size="9px" text-anchor="middle" transform="rotate(90,379,92.1)" id="text76">3V3</text>
+        <text class="label" x="395" y="92.099998" font-size="9px" text-anchor="middle" transform="rotate(90,395,92.1)" id="text77">3V3</text>
+        <text class="label" x="117.6421" y="-36.381413" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text78">1</text>
+        <text class="label" x="118.14368" y="-67.428848" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text79">2</text>
+        <text class="label" x="379" y="120.15" font-size="9px" text-anchor="middle" transform="rotate(90,379,120.15)" id="text80">47</text>
+        <text class="label" x="395" y="120.15" font-size="9px" text-anchor="middle" transform="rotate(90,395,120.15)" id="text81">RUN</text>
+        <text class="label" x="145.69209" y="-36.381416" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text82">3</text>
+        <text class="label" x="146.19368" y="-67.428848" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text83">4</text>
+        <text class="label" x="379" y="148.2" font-size="9px" text-anchor="middle" transform="rotate(90,379,148.2)" id="text84">45</text>
+        <text class="label" x="395" y="148.2" font-size="9px" text-anchor="middle" transform="rotate(90,395,148.2)" id="text85">46</text>
+        <text class="label" x="173.7421" y="-36.381413" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text86">5</text>
+        <text class="label" x="174.24368" y="-67.428848" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text87">6</text>
+        <text class="label" x="379" y="176.25" font-size="9px" text-anchor="middle" transform="rotate(90,379,176.25)" id="text88">43</text>
+        <text class="label" x="395" y="176.25" font-size="9px" text-anchor="middle" transform="rotate(90,395,176.25)" id="text89">44</text>
+        <text class="label" x="201.7921" y="-36.381409" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text90">7</text>
+        <text class="label" x="202.29367" y="-67.428848" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text91">8</text>
+        <text class="label" x="379" y="204.3" font-size="9px" text-anchor="middle" transform="rotate(90,379,204.3)" id="text92">41</text>
+        <text class="label" x="395" y="204.3" font-size="9px" text-anchor="middle" transform="rotate(90,395,204.3)" id="text93">42</text>
+        <text class="label" x="229.84209" y="-36.381409" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text94">9</text>
+        <text class="label" x="230.34367" y="-67.428841" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text95">10</text>
+        <text class="label" x="379" y="232.35001" font-size="9px" text-anchor="middle" transform="rotate(90,379,232.35)" id="text96">39</text>
+        <text class="label" x="395" y="232.35001" font-size="9px" text-anchor="middle" transform="rotate(90,395,232.35)" id="text97">40</text>
+        <text class="label" x="257.89209" y="-36.38142" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text98">11</text>
+        <text class="label" x="258.39368" y="-67.428856" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text99">12</text>
+        <text class="label" x="379" y="260.39999" font-size="9px" text-anchor="middle" transform="rotate(90,379,260.4)" id="text100">37</text>
+        <text class="label" x="395" y="260.39999" font-size="9px" text-anchor="middle" transform="rotate(90,395,260.4)" id="text101">38</text>
+        <text class="label" x="285.94211" y="-36.381401" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text102">13</text>
+        <text class="label" x="286.44366" y="-67.428833" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text103">14</text>
+        <text class="label" x="379" y="288.45001" font-size="9px" text-anchor="middle" transform="rotate(90,379,288.45)" id="text104">35</text>
+        <text class="label" x="395" y="288.45001" font-size="9px" text-anchor="middle" transform="rotate(90,395,288.45)" id="text105">36</text>
+        <text class="label" x="313.9921" y="-36.381413" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text106">15</text>
+        <text class="label" x="314.49368" y="-67.428848" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text107">16</text>
+        <text class="label" x="379" y="316.5" font-size="9px" text-anchor="middle" transform="rotate(90,379,316.5)" id="text108">33</text>
+        <text class="label" x="395" y="316.5" font-size="9px" text-anchor="middle" transform="rotate(90,395,316.5)" id="text109">34</text>
+        <text class="label" x="342.04208" y="-36.381424" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text110">17</text>
+        <text class="label" x="342.54367" y="-67.428864" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text111">18</text>
+        <text class="label" x="379" y="344.54999" font-size="9px" text-anchor="middle" transform="rotate(90,379,344.55)" id="text112">31</text>
+        <text class="label" x="395" y="344.54999" font-size="9px" text-anchor="middle" transform="rotate(90,395,344.55)" id="text113">32</text>
+        <text class="label" x="370.0921" y="-36.381409" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text114">19</text>
+        <text class="label" x="370.59369" y="-67.428841" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text115">20</text>
+        <text class="label" x="379" y="372.60001" font-size="9px" text-anchor="middle" transform="rotate(90,379,372.6)" id="text116">29</text>
+        <text class="label" x="395" y="372.60001" font-size="9px" text-anchor="middle" transform="rotate(90,395,372.6)" id="text117">30</text>
+        <text class="label" x="398.14209" y="-36.38142" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text118">21</text>
+        <text class="label" x="398.64368" y="-67.428856" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text119">22</text>
+        <text class="label" x="379" y="400.64999" font-size="9px" text-anchor="middle" transform="rotate(90,379,400.65)" id="text120">27</text>
+        <text class="label" x="395" y="400.64999" font-size="9px" text-anchor="middle" transform="rotate(90,395,400.65)" id="text121">28</text>
+        <text class="label" x="426.19211" y="-36.381401" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text122">23</text>
+        <text class="label" x="426.69366" y="-67.428833" font-size="9px" text-anchor="middle" transform="rotate(90)" id="text123">24</text>
+        <text class="label" x="379" y="428.70001" font-size="9px" text-anchor="middle" transform="rotate(90,379,428.7)" id="text124">25</text>
+        <text class="label" x="395" y="428.70001" font-size="9px" text-anchor="middle" transform="rotate(90,395,428.7)" id="text125">26</text>
+        <text class="label" x="343.02213" y="-102.73023" font-size="11px" text-anchor="end" transform="rotate(90)" id="text126">3V3</text>
+        <text class="label" x="341.76819" y="-131.47945" font-size="11px" text-anchor="end" transform="rotate(90)" id="text127">DIO</text>
+        <text class="label" x="342.77133" y="-159.97786" font-size="11px" text-anchor="end" transform="rotate(90)" id="text128">CLK</text>
+        <text class="label" x="343.02213" y="-188.99051" font-size="11px" text-anchor="end" transform="rotate(90)" id="text129">GND</text>
+        <text class="label" x="452" y="453.39001" font-size="15px" text-anchor="start" transform="rotate(180,452,453.39)" id="text132">RP2350B</text>
+        <text class="label" x="452" y="438.73999" font-size="10px" text-anchor="start" transform="rotate(180,452,438.74)" id="text133">V1.0</text>
+        <text class="label" x="423.88983" y="-328.50522" font-size="11px" text-anchor="start" transform="rotate(90)" id="text135">KEY</text>
+        <text class="label" x="424.23911" y="-279.16611" font-size="11px" text-anchor="start" transform="rotate(90)" id="text136">RST</text>
+        <text class="label" x="420.69241" y="-228.40833" font-size="11px" text-anchor="start" transform="rotate(90)" id="text137">BOOT</text>
+      </g>
+    </g>
+    <g id="usb-c" inkscape:groupmode="layer" inkscape:label="usb-c">
+      <rect class="metal" x="188" y="7" width="94" height="84" rx="0" id="rect139" />
+    </g>
+    <g id="switches" inkscape:groupmode="layer" inkscape:label="switches">
+      <g id="boot-switch" transform="translate(257.77 434.85) rotate(0)">
+        <rect class="metal" x="-18.45" y="-24.36" width="36.89" height="48.73" rx="1" id="rect140" />
+        <rect class="metal" x="-9.59" y="-26.36" width="19.18" height="52.73" rx="0.5" id="rect141" />
+        <rect class="chip" x="-13.28" y="-16.08" width="26.559999" height="32.16" rx="11.250729" id="rect142" />
+      </g>
+      <g id="reset-switch" transform="translate(307.87 434.85) rotate(0)">
+        <rect class="metal" x="-18.45" y="-24.36" width="36.89" height="48.73" rx="1" id="rect143" />
+        <rect class="metal" x="-9.59" y="-26.36" width="19.18" height="52.73" rx="0.5" id="rect144" />
+        <rect class="chip" x="-13.28" y="-16.08" width="26.559999" height="32.16" rx="10.896057" id="rect145" />
+      </g>
+      <g id="key-switch" transform="translate(357.52 434.85) rotate(0)">
+        <rect class="metal" x="-18.45" y="-24.36" width="36.89" height="48.73" rx="1" id="rect146" />
+        <rect class="metal" x="-9.59" y="-26.36" width="19.18" height="52.73" rx="0.5" id="rect147" />
+        <rect class="chip" x="-13.28" y="-16.08" width="26.559999" height="32.16" rx="11.428064" id="rect148" />
+      </g>
+    </g>
+    <g id="memory" inkscape:groupmode="layer" inkscape:label="memory">
+      <g id="flash" transform="translate(143 137.89) rotate(-45)">
+        <rect class="metal" x="-44.34" y="-23.93" width="13" height="5.5" rx="0.5" id="rect149" />
+        <rect class="metal" x="31.34" y="-23.93" width="13" height="5.5" rx="0.5" id="rect150" />
+        <rect class="metal" x="-44.34" y="-9.81" width="13" height="5.5" rx="0.5" id="rect151" />
+        <rect class="metal" x="31.34" y="-9.81" width="13" height="5.5" rx="0.5" id="rect152" />
+        <rect class="metal" x="-44.34" y="4.31" width="13" height="5.5" rx="0.5" id="rect153" />
+        <rect class="metal" x="31.34" y="4.31" width="13" height="5.5" rx="0.5" id="rect154" />
+        <rect class="metal" x="-44.34" y="18.43" width="13" height="5.5" rx="0.5" id="rect155" />
+        <rect class="metal" x="31.34" y="18.43" width="13" height="5.5" rx="0.5" id="rect156" />
+        <rect class="chip" x="-32.34" y="-28.24" width="64.68" height="56.48" rx="0.5" id="rect157" />
+        <circle class="metal" cx="-23.28" cy="-19.77" r="1.3" id="circle157" />
+      </g>
+    </g>
+    <g id="chips" inkscape:groupmode="layer" inkscape:label="chips">
+      <g id="rp2350b" transform="translate(237.73 266.78) rotate(45)">
+        <rect class="metal" x="-51.32" y="-58" width="1.3" height="3" rx="0.2" id="rect158" />
+        <rect class="metal" x="-51.32" y="55" width="1.3" height="3" rx="0.2" id="rect159" />
+        <rect class="metal" x="-58" y="-51.32" width="3" height="1.3" rx="0.2" id="rect160" />
+        <rect class="metal" x="55" y="-51.32" width="3" height="1.3" rx="0.2" id="rect161" />
+        <rect class="metal" x="-45.98" y="-58" width="1.3" height="3" rx="0.2" id="rect162" />
+        <rect class="metal" x="-45.98" y="55" width="1.3" height="3" rx="0.2" id="rect163" />
+        <rect class="metal" x="-58" y="-45.98" width="3" height="1.3" rx="0.2" id="rect164" />
+        <rect class="metal" x="55" y="-45.98" width="3" height="1.3" rx="0.2" id="rect165" />
+        <rect class="metal" x="-40.65" y="-58" width="1.3" height="3" rx="0.2" id="rect166" />
+        <rect class="metal" x="-40.65" y="55" width="1.3" height="3" rx="0.2" id="rect167" />
+        <rect class="metal" x="-58" y="-40.65" width="3" height="1.3" rx="0.2" id="rect168" />
+        <rect class="metal" x="55" y="-40.65" width="3" height="1.3" rx="0.2" id="rect169" />
+        <rect class="metal" x="-35.32" y="-58" width="1.3" height="3" rx="0.2" id="rect170" />
+        <rect class="metal" x="-35.32" y="55" width="1.3" height="3" rx="0.2" id="rect171" />
+        <rect class="metal" x="-58" y="-35.32" width="3" height="1.3" rx="0.2" id="rect172" />
+        <rect class="metal" x="55" y="-35.32" width="3" height="1.3" rx="0.2" id="rect173" />
+        <rect class="metal" x="-29.98" y="-58" width="1.3" height="3" rx="0.2" id="rect174" />
+        <rect class="metal" x="-29.98" y="55" width="1.3" height="3" rx="0.2" id="rect175" />
+        <rect class="metal" x="-58" y="-29.98" width="3" height="1.3" rx="0.2" id="rect176" />
+        <rect class="metal" x="55" y="-29.98" width="3" height="1.3" rx="0.2" id="rect177" />
+        <rect class="metal" x="-24.65" y="-58" width="1.3" height="3" rx="0.2" id="rect178" />
+        <rect class="metal" x="-24.65" y="55" width="1.3" height="3" rx="0.2" id="rect179" />
+        <rect class="metal" x="-58" y="-24.65" width="3" height="1.3" rx="0.2" id="rect180" />
+        <rect class="metal" x="55" y="-24.65" width="3" height="1.3" rx="0.2" id="rect181" />
+        <rect class="metal" x="-19.32" y="-58" width="1.3" height="3" rx="0.2" id="rect182" />
+        <rect class="metal" x="-19.32" y="55" width="1.3" height="3" rx="0.2" id="rect183" />
+        <rect class="metal" x="-58" y="-19.32" width="3" height="1.3" rx="0.2" id="rect184" />
+        <rect class="metal" x="55" y="-19.32" width="3" height="1.3" rx="0.2" id="rect185" />
+        <rect class="metal" x="-13.98" y="-58" width="1.3" height="3" rx="0.2" id="rect186" />
+        <rect class="metal" x="-13.98" y="55" width="1.3" height="3" rx="0.2" id="rect187" />
+        <rect class="metal" x="-58" y="-13.98" width="3" height="1.3" rx="0.2" id="rect188" />
+        <rect class="metal" x="55" y="-13.98" width="3" height="1.3" rx="0.2" id="rect189" />
+        <rect class="metal" x="-8.65" y="-58" width="1.3" height="3" rx="0.2" id="rect190" />
+        <rect class="metal" x="-8.65" y="55" width="1.3" height="3" rx="0.2" id="rect191" />
+        <rect class="metal" x="-58" y="-8.65" width="3" height="1.3" rx="0.2" id="rect192" />
+        <rect class="metal" x="55" y="-8.65" width="3" height="1.3" rx="0.2" id="rect193" />
+        <rect class="metal" x="-3.32" y="-58" width="1.3" height="3" rx="0.2" id="rect194" />
+        <rect class="metal" x="-3.32" y="55" width="1.3" height="3" rx="0.2" id="rect195" />
+        <rect class="metal" x="-58" y="-3.32" width="3" height="1.3" rx="0.2" id="rect196" />
+        <rect class="metal" x="55" y="-3.32" width="3" height="1.3" rx="0.2" id="rect197" />
+        <rect class="metal" x="2.02" y="-58" width="1.3" height="3" rx="0.2" id="rect198" />
+        <rect class="metal" x="2.02" y="55" width="1.3" height="3" rx="0.2" id="rect199" />
+        <rect class="metal" x="-58" y="2.02" width="3" height="1.3" rx="0.2" id="rect200" />
+        <rect class="metal" x="55" y="2.02" width="3" height="1.3" rx="0.2" id="rect201" />
+        <rect class="metal" x="7.35" y="-58" width="1.3" height="3" rx="0.2" id="rect202" />
+        <rect class="metal" x="7.35" y="55" width="1.3" height="3" rx="0.2" id="rect203" />
+        <rect class="metal" x="-58" y="7.35" width="3" height="1.3" rx="0.2" id="rect204" />
+        <rect class="metal" x="55" y="7.35" width="3" height="1.3" rx="0.2" id="rect205" />
+        <rect class="metal" x="12.68" y="-58" width="1.3" height="3" rx="0.2" id="rect206" />
+        <rect class="metal" x="12.68" y="55" width="1.3" height="3" rx="0.2" id="rect207" />
+        <rect class="metal" x="-58" y="12.68" width="3" height="1.3" rx="0.2" id="rect208" />
+        <rect class="metal" x="55" y="12.68" width="3" height="1.3" rx="0.2" id="rect209" />
+        <rect class="metal" x="18.02" y="-58" width="1.3" height="3" rx="0.2" id="rect210" />
+        <rect class="metal" x="18.02" y="55" width="1.3" height="3" rx="0.2" id="rect211" />
+        <rect class="metal" x="-58" y="18.02" width="3" height="1.3" rx="0.2" id="rect212" />
+        <rect class="metal" x="55" y="18.02" width="3" height="1.3" rx="0.2" id="rect213" />
+        <rect class="metal" x="23.35" y="-58" width="1.3" height="3" rx="0.2" id="rect214" />
+        <rect class="metal" x="23.35" y="55" width="1.3" height="3" rx="0.2" id="rect215" />
+        <rect class="metal" x="-58" y="23.35" width="3" height="1.3" rx="0.2" id="rect216" />
+        <rect class="metal" x="55" y="23.35" width="3" height="1.3" rx="0.2" id="rect217" />
+        <rect class="metal" x="28.68" y="-58" width="1.3" height="3" rx="0.2" id="rect218" />
+        <rect class="metal" x="28.68" y="55" width="1.3" height="3" rx="0.2" id="rect219" />
+        <rect class="metal" x="-58" y="28.68" width="3" height="1.3" rx="0.2" id="rect220" />
+        <rect class="metal" x="55" y="28.68" width="3" height="1.3" rx="0.2" id="rect221" />
+        <rect class="metal" x="34.02" y="-58" width="1.3" height="3" rx="0.2" id="rect222" />
+        <rect class="metal" x="34.02" y="55" width="1.3" height="3" rx="0.2" id="rect223" />
+        <rect class="metal" x="-58" y="34.02" width="3" height="1.3" rx="0.2" id="rect224" />
+        <rect class="metal" x="55" y="34.02" width="3" height="1.3" rx="0.2" id="rect225" />
+        <rect class="metal" x="39.35" y="-58" width="1.3" height="3" rx="0.2" id="rect226" />
+        <rect class="metal" x="39.35" y="55" width="1.3" height="3" rx="0.2" id="rect227" />
+        <rect class="metal" x="-58" y="39.35" width="3" height="1.3" rx="0.2" id="rect228" />
+        <rect class="metal" x="55" y="39.35" width="3" height="1.3" rx="0.2" id="rect229" />
+        <rect class="metal" x="44.68" y="-58" width="1.3" height="3" rx="0.2" id="rect230" />
+        <rect class="metal" x="44.68" y="55" width="1.3" height="3" rx="0.2" id="rect231" />
+        <rect class="metal" x="-58" y="44.68" width="3" height="1.3" rx="0.2" id="rect232" />
+        <rect class="metal" x="55" y="44.68" width="3" height="1.3" rx="0.2" id="rect233" />
+        <rect class="metal" x="50.02" y="-58" width="1.3" height="3" rx="0.2" id="rect234" />
+        <rect class="metal" x="50.02" y="55" width="1.3" height="3" rx="0.2" id="rect235" />
+        <rect class="metal" x="-58" y="50.02" width="3" height="1.3" rx="0.2" id="rect236" />
+        <rect class="metal" x="55" y="50.02" width="3" height="1.3" rx="0.2" id="rect237" />
+        <rect class="chip" x="-56" y="-56" width="112" height="112" rx="0.6" id="rect238" />
+        <ellipse class="metal" cx="-51" cy="-51" rx="1.5" ry="1.5" id="ellipse238" />
+      </g>
+      <g id="inductor" transform="matrix(0.60636086,0.60187445,-0.85019431,0.84700042,202.86065,180.45271)">
+        <rect class="chip" x="-11" y="-11" width="22" height="22" rx="0.60000002" id="rect239" />
+      </g>
+    </g>
+    <g id="power" inkscape:groupmode="layer" inkscape:label="power">
+      <g id="input-regulator" transform="translate(327.91 80.49) rotate(0)">
+        <rect class="metal" x="-2.77" y="-10.97" width="5.54" height="4" rx="0.3" id="rect240" />
+        <rect class="metal" x="-14.54" y="6.97" width="5.54" height="4" rx="0.3" id="rect241" />
+        <rect class="metal" x="9" y="6.97" width="5.54" height="4" rx="0.3" id="rect242" />
+        <rect class="chip" x="-17.31" y="-7.97" width="34.62" height="15.94" rx="0.5" id="rect243" />
+      </g>
+      <g id="regulator" transform="matrix(1,0,0,1.2744341,340.21,148.89028)">
+        <rect class="metal" x="-14.92" y="-11.88" width="5.6799998" height="4" rx="0.30000001" id="rect244" />
+        <rect class="metal" x="-2.8399999" y="-11.88" width="5.6799998" height="4" rx="0.30000001" id="rect245" />
+        <rect class="metal" x="9.2399998" y="-11.88" width="5.6799998" height="4" rx="0.30000001" id="rect246" />
+        <rect class="metal" x="-14.92" y="7.8800001" width="5.6799998" height="4" rx="0.30000001" id="rect247" />
+        <rect class="metal" x="9.2399998" y="7.8800001" width="5.6799998" height="4" rx="0.30000001" id="rect248" />
+        <rect class="chip" x="-17.77" y="-8.8800001" width="35.529999" height="17.76" rx="0.5" id="rect249" />
+      </g>
+    </g>
+    <g id="crystal" inkscape:groupmode="layer" inkscape:label="crystal">
+      <g id="crystal-12mhz" transform="rotate(-45,566.3867,-237.43301)">
+        <rect class="gold" x="-19.360001" y="-15.26" width="38.709999" height="30.52" rx="2" id="rect250" />
+        <rect class="metal" x="-18.360001" y="-14.26" width="36.709999" height="28.52" rx="1" id="rect251" />
+      </g>
+    </g>
+    <g id="passives" inkscape:groupmode="layer" inkscape:label="passives">
+      <g id="r-flash-1" transform="translate(135.25 59.09) rotate(-45)">
+        <rect class="metal" x="-6.61" y="-2.73" width="13.21" height="5.47" rx="0.4" id="rect252" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.93" height="5.47" rx="0" id="rect253" />
+      </g>
+      <g id="r-flash-2" transform="translate(142.54 74.58) rotate(-45)">
+        <rect class="metal" x="-6.61" y="-2.73" width="13.21" height="5.47" rx="0.4" id="rect254" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.93" height="5.47" rx="0" id="rect255" />
+      </g>
+      <g id="c-flash-1" transform="translate(149.83 81.86) rotate(-45)">
+        <rect class="metal" x="-6.61" y="-2.73" width="13.21" height="5.47" rx="0.4" id="rect256" />
+        <rect class="gold" x="-3.96" y="-2.73" width="7.93" height="5.47" rx="0" id="rect257" />
+      </g>
+      <g id="r-flash-3" transform="translate(131.15 91.89) rotate(-45)">
+        <rect class="metal" x="-6.61" y="-2.73" width="13.21" height="5.47" rx="0.4" id="rect258" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.93" height="5.47" rx="0" id="rect259" />
+      </g>
+      <g id="r-flash-4" transform="translate(112.48 90.97) rotate(-45)">
+        <rect class="metal" x="-6.61" y="-2.73" width="13.21" height="5.47" rx="0.4" id="rect260" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.93" height="5.47" rx="0" id="rect261" />
+      </g>
+      <g id="r-flash-5" transform="translate(112.48 107.37) rotate(-45)">
+        <rect class="metal" x="-6.61" y="-2.73" width="13.21" height="5.47" rx="0.4" id="rect262" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.93" height="5.47" rx="0" id="rect263" />
+      </g>
+      <g id="r-usb" transform="rotate(90,51.957115,164.7813)">
+        <rect class="metal" x="-6.3800001" y="-2.5" width="12.75" height="5.0100002" rx="0.40000001" id="rect264" />
+        <rect class="chip" x="-3.8199999" y="-2.5" width="7.6500001" height="5.0100002" rx="0" id="rect265" />
+      </g>
+      <g id="diode-usb" transform="rotate(90,57.06672,171.14486)">
+        <rect class="metal" x="-8.6499996" y="-3.1900001" width="17.309999" height="6.3800001" rx="0.40000001" id="rect266" />
+        <rect class="chip" x="-5.1900001" y="-3.1900001" width="10.39" height="6.3800001" rx="0" id="rect267" />
+      </g>
+      <g id="diode-usb-2" transform="rotate(90,66.136581,180.2663)">
+        <rect class="metal" x="-8.6499996" y="-3.1900001" width="17.309999" height="6.3800001" rx="0.40000001" id="rect268" />
+        <rect class="chip" x="-5.1900001" y="-3.1900001" width="10.39" height="6.3800001" rx="0" id="rect269" />
+      </g>
+      <g id="diode-usb-3" transform="translate(266.37261,109.10103)">
+        <rect class="metal" x="-8.6499996" y="-3.1900001" width="17.309999" height="6.3800001" rx="0.40000001" id="rect270" />
+        <rect class="chip" x="-5.1900001" y="-3.1900001" width="10.39" height="6.3800001" rx="0" id="rect271" />
+      </g>
+      <g id="r-usb-bottom" transform="rotate(90,66.597393,191.92498)">
+        <rect class="metal" x="-6.6100001" y="-2.73" width="13.21" height="5.4699998" rx="0.40000001" id="rect272" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.9299998" height="5.4699998" rx="0" id="rect273" />
+      </g>
+      <g id="c-regulator-1" transform="translate(348.50316,110.78791)">
+        <rect class="metal" x="-6.6100001" y="-2.96" width="13.21" height="5.9200001" rx="0.40000001" id="rect276" />
+        <rect class="gold" x="-3.96" y="-2.96" width="7.9299998" height="5.9200001" rx="0" id="rect277" />
+      </g>
+      <g id="c-regulator-2" transform="translate(346.49684,123.02344)">
+        <rect class="metal" x="-10.93" y="-4.7800002" width="21.860001" height="9.5600004" rx="0.40000001" id="rect278" />
+        <rect class="gold" x="-6.5599999" y="-4.7800002" width="13.12" height="9.5600004" rx="0" id="rect279" />
+      </g>
+      <g id="r-regulator-left" transform="translate(314.71 135.61) rotate(90)">
+        <rect class="metal" x="-6.61" y="-2.73" width="13.21" height="5.47" rx="0.4" id="rect280" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.93" height="5.47" rx="0" id="rect281" />
+      </g>
+      <g id="r-regulator-left-5" transform="rotate(90,73.002543,228.68528)">
+        <rect class="metal" x="-6.6100001" y="-2.73" width="13.21" height="5.4699998" rx="0.40000001" id="rect280-4" style="fill:#aeb8c1" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.9299998" height="5.4699998" rx="0" id="rect281-3" style="fill:#101417" />
+      </g>
+      <g id="c-regulator-right" transform="translate(362.99 162.93) rotate(90)">
+        <rect class="metal" x="-6.61" y="-2.96" width="13.21" height="5.92" rx="0.4" id="rect282" />
+        <rect class="gold" x="-3.96" y="-2.96" width="7.93" height="5.92" rx="0" id="rect283" />
+      </g>
+      <g id="c-regulator-bottom" transform="translate(340.67 176.14) rotate(0)">
+        <rect class="metal" x="-10.93" y="-4.78" width="21.86" height="9.56" rx="0.4" id="rect284" />
+        <rect class="gold" x="-6.56" y="-4.78" width="13.12" height="9.56" rx="0" id="rect285" />
+      </g>
+      <g id="c-core-1" transform="translate(193.1 164.76) rotate(-45)">
+        <rect class="metal" x="-6.61" y="-3.19" width="13.21" height="6.38" rx="0.4" id="rect286" />
+        <rect class="gold" x="-3.96" y="-3.19" width="7.93" height="6.38" rx="0" id="rect287" />
+      </g>
+      <g id="r-core-1" transform="translate(173.06 181.61) rotate(45)">
+        <rect class="metal" x="-6.61" y="-2.73" width="13.21" height="5.47" rx="0.4" id="rect288" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.93" height="5.47" rx="0" id="rect289" />
+      </g>
+      <g id="r-core-2" transform="translate(178.07 172.5) rotate(45)">
+        <rect class="metal" x="-6.61" y="-2.73" width="13.21" height="5.47" rx="0.4" id="rect290" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.93" height="5.47" rx="0" id="rect291" />
+      </g>
+      <g id="c-core-2" transform="translate(191.28 205.3) rotate(45)">
+        <rect class="metal" x="-6.61" y="-3.19" width="13.21" height="6.38" rx="0.4" id="rect292" />
+        <rect class="gold" x="-3.96" y="-3.19" width="7.93" height="6.38" rx="0" id="rect293" />
+      </g>
+      <g id="c-core-3" transform="translate(234.09 159.29) rotate(0)">
+        <rect class="metal" x="-6.61" y="-2.96" width="13.21" height="5.92" rx="0.4" id="rect294" />
+        <rect class="gold" x="-3.96" y="-2.96" width="7.93" height="5.92" rx="0" id="rect295" />
+      </g>
+      <g id="c-core-4" transform="translate(230.9 174.33) rotate(90)">
+        <rect class="metal" x="-6.61" y="-2.96" width="13.21" height="5.92" rx="0.4" id="rect296" />
+        <rect class="gold" x="-3.96" y="-2.96" width="7.93" height="5.92" rx="0" id="rect297" />
+      </g>
+      <g id="r-core-3" transform="rotate(90,33.099343,207.37066)">
+        <rect class="metal" x="-6.6100001" y="-2.73" width="13.21" height="5.4699998" rx="0.40000001" id="rect298" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.9299998" height="5.4699998" rx="0" id="rect299" />
+      </g>
+      <g id="c-core-5" transform="rotate(45,-80.57469,405.83754)">
+        <rect class="metal" x="-6.6100001" y="-3.1900001" width="13.21" height="6.3800001" rx="0.40000001" id="rect300" />
+        <rect class="gold" x="-3.96" y="-3.1900001" width="7.9299998" height="6.3800001" rx="0" id="rect301" />
+      </g>
+      <g id="r-core-4" transform="translate(256.41 183.44) rotate(45)">
+        <rect class="metal" x="-6.61" y="-2.73" width="13.21" height="5.47" rx="0.4" id="rect302" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.93" height="5.47" rx="0" id="rect303" />
+      </g>
+      <g id="c-mcu-top-right-1" transform="rotate(-45,393.55122,-243.57024)">
+        <rect class="metal" x="-6.6100001" y="-3.1900001" width="13.21" height="6.3800001" rx="0.40000001" id="rect304" />
+        <rect class="gold" x="-3.96" y="-3.1900001" width="7.9299998" height="6.3800001" rx="0" id="rect305" />
+      </g>
+      <g id="c-mcu-top-right-2" transform="translate(295.12 213.95) rotate(-45)">
+        <rect class="metal" x="-6.61" y="-3.19" width="13.21" height="6.38" rx="0.4" id="rect306" />
+        <rect class="gold" x="-3.96" y="-3.19" width="7.93" height="6.38" rx="0" id="rect307" />
+      </g>
+      <g id="c-mcu-left" transform="translate(159.85 234.9) rotate(0)">
+        <rect class="metal" x="-6.61" y="-3.19" width="13.21" height="6.38" rx="0.4" id="rect308" />
+        <rect class="gold" x="-3.96" y="-3.19" width="7.93" height="6.38" rx="0" id="rect309" />
+      </g>
+      <g id="c-mcu-left-bottom" transform="translate(168.5 295.48) rotate(0)">
+        <rect class="metal" x="-6.61" y="-3.19" width="13.21" height="6.38" rx="0.4" id="rect310" />
+        <rect class="gold" x="-3.96" y="-3.19" width="7.93" height="6.38" rx="0" id="rect311" />
+      </g>
+      <g id="c-mcu-bottom-left" transform="translate(185.81 314.15) rotate(-45)">
+        <rect class="metal" x="-6.61" y="-3.19" width="13.21" height="6.38" rx="0.4" id="rect312" />
+        <rect class="gold" x="-3.96" y="-3.19" width="7.93" height="6.38" rx="0" id="rect313" />
+      </g>
+      <g id="c-mcu-bottom" transform="rotate(90,-63.761643,270.67566)">
+        <rect class="metal" x="-6.6100001" y="-3.1900001" width="13.21" height="6.3800001" rx="0.40000001" id="rect314" />
+        <rect class="gold" x="-3.96" y="-3.1900001" width="7.9299998" height="6.3800001" rx="0" id="rect315" />
+      </g>
+      <g id="c-mcu-right" transform="translate(316.98 254.03) rotate(45)">
+        <rect class="metal" x="-6.61" y="-3.19" width="13.21" height="6.38" rx="0.4" id="rect316" />
+        <rect class="gold" x="-3.96" y="-3.19" width="7.93" height="6.38" rx="0" id="rect317" />
+      </g>
+      <g id="c-mcu-right-bottom" transform="translate(295.12 303.22) rotate(-45)">
+        <rect class="metal" x="-6.61" y="-3.19" width="13.21" height="6.38" rx="0.4" id="rect318" />
+        <rect class="gold" x="-3.96" y="-3.19" width="7.93" height="6.38" rx="0" id="rect319" />
+      </g>
+      <g id="r-crystal-1" transform="rotate(-45,533.14562,-236.30771)">
+        <rect class="metal" x="-6.6100001" y="-2.73" width="13.21" height="5.4699998" rx="0.40000001" id="rect320" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.9299998" height="5.4699998" rx="0" id="rect321" />
+      </g>
+      <g id="c-crystal-1" transform="rotate(45,-194.31836,573.75001)">
+        <rect class="metal" x="-6.6100001" y="-3.1900001" width="13.21" height="6.3800001" rx="0.40000001" id="rect322" />
+        <rect class="gold" x="-3.96" y="-3.1900001" width="7.9299998" height="6.3800001" rx="0" id="rect323" />
+      </g>
+      <g id="c-crystal-2" transform="rotate(-45,542.13646,-211.73498)">
+        <rect class="metal" x="-6.6100001" y="-3.1900001" width="13.21" height="6.3800001" rx="0.40000001" id="rect324" />
+        <rect class="gold" x="-3.96" y="-3.1900001" width="7.9299998" height="6.3800001" rx="0" id="rect325" />
+      </g>
+      <g id="c-crystal-3" transform="translate(293.76 330.54) rotate(45)">
+        <rect class="metal" x="-6.61" y="-3.19" width="13.21" height="6.38" rx="0.4" id="rect326" />
+        <rect class="gold" x="-3.96" y="-3.19" width="7.93" height="6.38" rx="0" id="rect327" />
+      </g>
+      <g id="c-led" transform="translate(267.34 337.84) rotate(45)">
+        <rect class="metal" x="-6.61" y="-3.19" width="13.21" height="6.38" rx="0.4" id="rect328" />
+        <rect class="gold" x="-3.96" y="-3.19" width="7.93" height="6.38" rx="0" id="rect329" />
+      </g>
+      <g id="r-led" transform="translate(282.82 357.87) rotate(0)">
+        <rect class="metal" x="-6.61" y="-2.73" width="13.21" height="5.47" rx="0.4" id="rect330" />
+        <rect class="chip" x="-3.96" y="-2.73" width="7.93" height="5.47" rx="0" id="rect331" />
+      </g>
+      <g id="r-key-2" transform="rotate(90,-29.097425,357.736)">
+        <rect class="metal" x="-5.6999998" y="-2.5" width="11.39" height="5.0100002" rx="0.40000001" id="rect338" />
+        <rect class="chip" x="-3.4200001" y="-2.5" width="6.8299999" height="5.0100002" rx="0" id="rect339" />
+      </g>
+      <g id="r-key-3" transform="rotate(90,-24.533829,362.47694)">
+        <rect class="metal" x="-5.6999998" y="-2.5" width="11.39" height="5.0100002" rx="0.40000001" id="rect342" />
+        <rect class="chip" x="-3.4200001" y="-2.5" width="6.8299999" height="5.0100002" rx="0" id="rect343" />
+      </g>
+      <g id="diode-boot" transform="translate(258.23 394.31) rotate(0)">
+        <rect class="metal" x="-8.88" y="-3.19" width="17.76" height="6.38" rx="0.4" id="rect344" />
+        <rect class="chip" x="-5.33" y="-3.19" width="10.66" height="6.38" rx="0" id="rect345" />
+      </g>
+      <g id="diode-reset" transform="translate(308.33 394.31) rotate(0)">
+        <rect class="metal" x="-8.88" y="-3.19" width="17.76" height="6.38" rx="0.4" id="rect346" />
+        <rect class="chip" x="-5.33" y="-3.19" width="10.66" height="6.38" rx="0" id="rect347" />
+      </g>
+      <g id="diode-key" transform="translate(357.98 394.31) rotate(0)">
+        <rect class="metal" x="-8.88" y="-3.19" width="17.76" height="6.38" rx="0.4" id="rect348" />
+        <rect class="chip" x="-5.33" y="-3.19" width="10.66" height="6.38" rx="0" id="rect349" />
+      </g>
+    </g>
+    <g id="indicators" inkscape:groupmode="layer" inkscape:label="indicators">
+      <g id="power-led" transform="translate(283.28 151.1) rotate(0)">
+        <rect class="metal" x="-10.25" y="-4.1" width="20.5" height="8.2" rx="0.5" id="rect350" />
+        <rect class="silk" x="-6.97" y="-4.1" width="13.94" height="8.2" rx="0.3" id="rect351" />
+      </g>
+      <g id="status-led" transform="translate(275.99 376.09) rotate(90)">
+        <rect class="metal" x="-10.25" y="-4.1" width="20.5" height="8.2" rx="0.5" id="rect352" />
+        <rect class="silk" x="-6.97" y="-4.1" width="13.94" height="8.2" rx="0.3" id="rect353" />
+      </g>
+    </g>
+    <g id="silk-markings" inkscape:groupmode="layer" inkscape:label="silk-markings">
+      <g id="white-marking" transform="translate(149.91336,385.44526)">
+        <rect class="silk" x="-50" y="-13.5" width="100" height="27" rx="8" id="rect354" />
+      </g>
+    </g>
+  </g>
+  <g id="pinout-labels" inkscape:groupmode="layer" inkscape:label="Pinout labels">
+    <g id="pinout-left-1" data-anchor-x="108" data-anchor-y="63.871971" data-pad-center="108,63.871971" data-board-pin="5V">
+      <rect id="pinout-left-1-function-pill" x="-209.6" y="79.921971" width="144" height="24" rx="12.0" fill="#FA6A62" stroke="none" />
+      <text id="pinout-left-1-function-text" class="pinout-label" x="-137.6" y="91.921971" fill="#222628" stroke="none">+5V (INPUT)</text>
+    </g>
+    <g id="pinout-left-2" data-anchor-x="50" data-anchor-y="119.971971" data-pad-center="50,119.971971" data-board-pin="GND">
+      <rect id="pinout-left-2-function-pill" x="-209.6" y="107.971971" width="144" height="24" rx="12.0" fill="#505457" stroke="none" />
+      <text id="pinout-left-2-function-text" class="pinout-label" x="-137.6" y="119.971971" fill="#FFFFFF" stroke="none">GND</text>
+    </g>
+    <g id="pinout-left-3" data-anchor-x="108" data-anchor-y="119.971971" data-pad-center="108,119.971971" data-board-pin="GND">
+      <rect id="pinout-left-3-function-pill" x="-209.6" y="136.021971" width="144" height="24" rx="12.0" fill="#505457" stroke="none" />
+      <text id="pinout-left-3-function-text" class="pinout-label" x="-137.6" y="148.021971" fill="#FFFFFF" stroke="none">GND</text>
+    </g>
+    <g id="pinout-gp0" data-anchor-x="108" data-anchor-y="176.071971" data-pad-center="108,176.071971" data-gpio="0" data-source-cell="G4" data-source-value="Maple A">
+      <rect id="pinout-gp0-gpio-pill" x="-50.6" y="192.121971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp0-gpio-text" class="pinout-label" x="-21.8" y="204.121971" fill="#222628" stroke="none">GP0</text>
+      <rect id="pinout-gp0-function-pill" x="-209.6" y="192.121971" width="144" height="24" rx="12.0" fill="#B98CF0" stroke="none" />
+      <text id="pinout-gp0-function-text" class="pinout-label" x="-137.6" y="204.121971" fill="#222628" stroke="none">MAPLE A</text>
+    </g>
+    <g id="pinout-gp1" data-anchor-x="50" data-anchor-y="232.171971" data-pad-center="50,232.171971" data-gpio="1" data-source-cell="G5" data-source-value="Maple B">
+      <rect id="pinout-gp1-gpio-pill" x="-50.6" y="220.171971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp1-gpio-text" class="pinout-label" x="-21.8" y="232.171971" fill="#222628" stroke="none">GP1</text>
+      <rect id="pinout-gp1-function-pill" x="-209.6" y="220.171971" width="144" height="24" rx="12.0" fill="#B98CF0" stroke="none" />
+      <text id="pinout-gp1-function-text" class="pinout-label" x="-137.6" y="232.171971" fill="#222628" stroke="none">MAPLE B</text>
+    </g>
+    <g id="pinout-gp2" data-anchor-x="108" data-anchor-y="232.171971" data-pad-center="108,232.171971" data-gpio="2" data-source-cell="G6" data-source-value="OLED_SCK">
+      <rect id="pinout-gp2-gpio-pill" x="-50.6" y="248.221971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp2-gpio-text" class="pinout-label" x="-21.8" y="260.221971" fill="#222628" stroke="none">GP2</text>
+      <rect id="pinout-gp2-function-pill" x="-209.6" y="248.221971" width="144" height="24" rx="12.0" fill="#FA8CC0" stroke="none" />
+      <text id="pinout-gp2-function-text" class="pinout-label" x="-137.6" y="260.221971" fill="#222628" stroke="none">SPI SCL</text>
+    </g>
+    <g id="pinout-gp3" data-anchor-x="50" data-anchor-y="288.271971" data-pad-center="50,288.271971" data-gpio="3" data-source-cell="G7" data-source-value="OLED_SDA">
+      <rect id="pinout-gp3-gpio-pill" x="-50.6" y="276.271971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp3-gpio-text" class="pinout-label" x="-21.8" y="288.271971" fill="#222628" stroke="none">GP3</text>
+      <rect id="pinout-gp3-function-pill" x="-209.6" y="276.271971" width="144" height="24" rx="12.0" fill="#FA8CC0" stroke="none" />
+      <text id="pinout-gp3-function-text" class="pinout-label" x="-137.6" y="288.271971" fill="#222628" stroke="none">SPI SDA</text>
+    </g>
+    <g id="pinout-gp4" data-anchor-x="108" data-anchor-y="288.271971" data-pad-center="108,288.271971" data-gpio="4" data-source-cell="G8" data-source-value="OLED_RST">
+      <rect id="pinout-gp4-gpio-pill" x="-50.6" y="304.321971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp4-gpio-text" class="pinout-label" x="-21.8" y="316.321971" fill="#222628" stroke="none">GP4</text>
+      <rect id="pinout-gp4-function-pill" x="-209.6" y="304.321971" width="144" height="24" rx="12.0" fill="#FA8CC0" stroke="none" />
+      <text id="pinout-gp4-function-text" class="pinout-label" x="-137.6" y="316.321971" fill="#222628" stroke="none">SPI RST</text>
+    </g>
+    <g id="pinout-gp5" data-anchor-x="50" data-anchor-y="344.371971" data-pad-center="50,344.371971" data-gpio="5" data-source-cell="G9" data-source-value="OLED_DC">
+      <rect id="pinout-gp5-gpio-pill" x="-50.6" y="332.371971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp5-gpio-text" class="pinout-label" x="-21.8" y="344.371971" fill="#222628" stroke="none">GP5</text>
+      <rect id="pinout-gp5-function-pill" x="-209.6" y="332.371971" width="144" height="24" rx="12.0" fill="#FA8CC0" stroke="none" />
+      <text id="pinout-gp5-function-text" class="pinout-label" x="-137.6" y="344.371971" fill="#222628" stroke="none">SPI DC</text>
+    </g>
+    <g id="pinout-gp6" data-anchor-x="108" data-anchor-y="344.371971" data-pad-center="108,344.371971" data-gpio="6" data-source-cell="G10" data-source-value="A">
+      <rect id="pinout-gp6-gpio-pill" x="-50.6" y="360.421971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp6-gpio-text" class="pinout-label" x="-21.8" y="372.421971" fill="#222628" stroke="none">GP6</text>
+      <rect id="pinout-gp6-function-pill" x="-209.6" y="360.421971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp6-function-text" class="pinout-label" x="-137.6" y="372.421971" fill="#222628" stroke="none">A</text>
+    </g>
+    <g id="pinout-gp7" data-anchor-x="50" data-anchor-y="400.471971" data-pad-center="50,400.471971" data-gpio="7" data-source-cell="G11" data-source-value="B">
+      <rect id="pinout-gp7-gpio-pill" x="-50.6" y="388.471971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp7-gpio-text" class="pinout-label" x="-21.8" y="400.471971" fill="#222628" stroke="none">GP7</text>
+      <rect id="pinout-gp7-function-pill" x="-209.6" y="388.471971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp7-function-text" class="pinout-label" x="-137.6" y="400.471971" fill="#222628" stroke="none">B</text>
+    </g>
+    <g id="pinout-gp8" data-anchor-x="108" data-anchor-y="400.471971" data-pad-center="108,400.471971" data-gpio="8" data-source-cell="G12" data-source-value="X">
+      <rect id="pinout-gp8-gpio-pill" x="-50.6" y="416.521971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp8-gpio-text" class="pinout-label" x="-21.8" y="428.521971" fill="#222628" stroke="none">GP8</text>
+      <rect id="pinout-gp8-function-pill" x="-209.6" y="416.521971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp8-function-text" class="pinout-label" x="-137.6" y="428.521971" fill="#222628" stroke="none">X</text>
+    </g>
+    <g id="pinout-gp9" data-anchor-x="50" data-anchor-y="456.571971" data-pad-center="50,456.571971" data-gpio="9" data-source-cell="G13" data-source-value="Y">
+      <rect id="pinout-gp9-gpio-pill" x="-50.6" y="444.571971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp9-gpio-text" class="pinout-label" x="-21.8" y="456.571971" fill="#222628" stroke="none">GP9</text>
+      <rect id="pinout-gp9-function-pill" x="-209.6" y="444.571971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp9-function-text" class="pinout-label" x="-137.6" y="456.571971" fill="#222628" stroke="none">Y</text>
+    </g>
+    <g id="pinout-gp10" data-anchor-x="108" data-anchor-y="456.571971" data-pad-center="108,456.571971" data-gpio="10" data-source-cell="G14" data-source-value="C">
+      <rect id="pinout-gp10-gpio-pill" x="-50.6" y="472.62197100000003" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp10-gpio-text" class="pinout-label" x="-21.8" y="484.62197100000003" fill="#222628" stroke="none">GP10</text>
+      <rect id="pinout-gp10-function-pill" x="-209.6" y="472.62197100000003" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp10-function-text" class="pinout-label" x="-137.6" y="484.62197100000003" fill="#222628" stroke="none">C</text>
+    </g>
+    <g id="pinout-gp11" data-anchor-x="50" data-anchor-y="512.671971" data-pad-center="50,512.671971" data-gpio="11" data-source-cell="G15" data-source-value="Z">
+      <rect id="pinout-gp11-gpio-pill" x="-50.6" y="500.671971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp11-gpio-text" class="pinout-label" x="-21.8" y="512.671971" fill="#222628" stroke="none">GP11</text>
+      <rect id="pinout-gp11-function-pill" x="-209.6" y="500.671971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp11-function-text" class="pinout-label" x="-137.6" y="512.671971" fill="#222628" stroke="none">Z</text>
+    </g>
+    <g id="pinout-gp12" data-anchor-x="108" data-anchor-y="512.671971" data-pad-center="108,512.671971" data-gpio="12" data-source-cell="G16" data-source-value="D">
+      <rect id="pinout-gp12-gpio-pill" x="-50.6" y="528.7219709999999" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp12-gpio-text" class="pinout-label" x="-21.8" y="540.7219709999999" fill="#222628" stroke="none">GP12</text>
+      <rect id="pinout-gp12-function-pill" x="-209.6" y="528.7219709999999" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp12-function-text" class="pinout-label" x="-137.6" y="540.7219709999999" fill="#222628" stroke="none">D</text>
+    </g>
+    <g id="pinout-gp13" data-anchor-x="50" data-anchor-y="568.771971" data-pad-center="50,568.771971" data-gpio="13" data-source-cell="G17" data-source-value="DU">
+      <rect id="pinout-gp13-gpio-pill" x="-50.6" y="556.771971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp13-gpio-text" class="pinout-label" x="-21.8" y="568.771971" fill="#222628" stroke="none">GP13</text>
+      <rect id="pinout-gp13-function-pill" x="-209.6" y="556.771971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp13-function-text" class="pinout-label" x="-137.6" y="568.771971" fill="#222628" stroke="none">DU</text>
+    </g>
+    <g id="pinout-gp14" data-anchor-x="108" data-anchor-y="568.771971" data-pad-center="108,568.771971" data-gpio="14" data-source-cell="G18" data-source-value="DD">
+      <rect id="pinout-gp14-gpio-pill" x="-50.6" y="584.821971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp14-gpio-text" class="pinout-label" x="-21.8" y="596.821971" fill="#222628" stroke="none">GP14</text>
+      <rect id="pinout-gp14-function-pill" x="-209.6" y="584.821971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp14-function-text" class="pinout-label" x="-137.6" y="596.821971" fill="#222628" stroke="none">DD</text>
+    </g>
+    <g id="pinout-gp15" data-anchor-x="50" data-anchor-y="624.871971" data-pad-center="50,624.871971" data-gpio="15" data-source-cell="G19" data-source-value="DL">
+      <rect id="pinout-gp15-gpio-pill" x="-50.6" y="612.871971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp15-gpio-text" class="pinout-label" x="-21.8" y="624.871971" fill="#222628" stroke="none">GP15</text>
+      <rect id="pinout-gp15-function-pill" x="-209.6" y="612.871971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp15-function-text" class="pinout-label" x="-137.6" y="624.871971" fill="#222628" stroke="none">DL</text>
+    </g>
+    <g id="pinout-gp16" data-anchor-x="108" data-anchor-y="624.871971" data-pad-center="108,624.871971" data-gpio="16" data-source-cell="G20" data-source-value="DR">
+      <rect id="pinout-gp16-gpio-pill" x="-50.6" y="640.921971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp16-gpio-text" class="pinout-label" x="-21.8" y="652.921971" fill="#222628" stroke="none">GP16</text>
+      <rect id="pinout-gp16-function-pill" x="-209.6" y="640.921971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp16-function-text" class="pinout-label" x="-137.6" y="652.921971" fill="#222628" stroke="none">DR</text>
+    </g>
+    <g id="pinout-gp17" data-anchor-x="50" data-anchor-y="680.971971" data-pad-center="50,680.971971" data-gpio="17" data-source-cell="G21" data-source-value="DU2">
+      <rect id="pinout-gp17-gpio-pill" x="-50.6" y="668.971971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp17-gpio-text" class="pinout-label" x="-21.8" y="680.971971" fill="#222628" stroke="none">GP17</text>
+      <rect id="pinout-gp17-function-pill" x="-209.6" y="668.971971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp17-function-text" class="pinout-label" x="-137.6" y="680.971971" fill="#222628" stroke="none">DU2</text>
+    </g>
+    <g id="pinout-gp18" data-anchor-x="108" data-anchor-y="680.971971" data-pad-center="108,680.971971" data-gpio="18" data-source-cell="G22" data-source-value="DD2">
+      <rect id="pinout-gp18-gpio-pill" x="-50.6" y="697.021971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp18-gpio-text" class="pinout-label" x="-21.8" y="709.021971" fill="#222628" stroke="none">GP18</text>
+      <rect id="pinout-gp18-function-pill" x="-209.6" y="697.021971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp18-function-text" class="pinout-label" x="-137.6" y="709.021971" fill="#222628" stroke="none">DD2</text>
+    </g>
+    <g id="pinout-gp19" data-anchor-x="50" data-anchor-y="737.071971" data-pad-center="50,737.071971" data-gpio="19" data-source-cell="G23" data-source-value="DL2">
+      <rect id="pinout-gp19-gpio-pill" x="-50.6" y="725.071971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp19-gpio-text" class="pinout-label" x="-21.8" y="737.071971" fill="#222628" stroke="none">GP19</text>
+      <rect id="pinout-gp19-function-pill" x="-209.6" y="725.071971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp19-function-text" class="pinout-label" x="-137.6" y="737.071971" fill="#222628" stroke="none">DL2</text>
+    </g>
+    <g id="pinout-gp20" data-anchor-x="108" data-anchor-y="737.071971" data-pad-center="108,737.071971" data-gpio="20" data-source-cell="G24" data-source-value="DR2">
+      <rect id="pinout-gp20-gpio-pill" x="-50.6" y="753.1219709999999" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp20-gpio-text" class="pinout-label" x="-21.8" y="765.1219709999999" fill="#222628" stroke="none">GP20</text>
+      <rect id="pinout-gp20-function-pill" x="-209.6" y="753.1219709999999" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp20-function-text" class="pinout-label" x="-137.6" y="765.1219709999999" fill="#222628" stroke="none">DR2</text>
+    </g>
+    <g id="pinout-gp21" data-anchor-x="50" data-anchor-y="793.171971" data-pad-center="50,793.171971" data-gpio="21" data-source-cell="G25" data-source-value="START">
+      <rect id="pinout-gp21-gpio-pill" x="-50.6" y="781.171971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp21-gpio-text" class="pinout-label" x="-21.8" y="793.171971" fill="#222628" stroke="none">GP21</text>
+      <rect id="pinout-gp21-function-pill" x="-209.6" y="781.171971" width="144" height="24" rx="12.0" fill="#A9EC72" stroke="none" />
+      <text id="pinout-gp21-function-text" class="pinout-label" x="-137.6" y="793.171971" fill="#222628" stroke="none">START</text>
+    </g>
+    <g id="pinout-gp22" data-anchor-x="108" data-anchor-y="793.171971" data-pad-center="108,793.171971" data-gpio="22" data-source-cell="G26" data-source-value="MIC_SCK">
+      <rect id="pinout-gp22-gpio-pill" x="-50.6" y="809.2219709999999" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp22-gpio-text" class="pinout-label" x="-21.8" y="821.2219709999999" fill="#222628" stroke="none">GP22</text>
+      <rect id="pinout-gp22-function-pill" x="-209.6" y="809.2219709999999" width="144" height="24" rx="12.0" fill="#6FAEF2" stroke="none" />
+      <text id="pinout-gp22-function-text" class="pinout-label" x="-137.6" y="821.2219709999999" fill="#222628" stroke="none">MIC SCK</text>
+    </g>
+    <g id="pinout-gp23" data-anchor-x="50" data-anchor-y="849.271971" data-pad-center="50,849.271971" data-gpio="23" data-source-cell="G27" data-source-value="MIC_WS">
+      <rect id="pinout-gp23-gpio-pill" x="-50.6" y="837.271971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp23-gpio-text" class="pinout-label" x="-21.8" y="849.271971" fill="#222628" stroke="none">GP23</text>
+      <rect id="pinout-gp23-function-pill" x="-209.6" y="837.271971" width="144" height="24" rx="12.0" fill="#6FAEF2" stroke="none" />
+      <text id="pinout-gp23-function-text" class="pinout-label" x="-137.6" y="849.271971" fill="#222628" stroke="none">MIC WS</text>
+    </g>
+    <g id="pinout-gp24" data-anchor-x="108" data-anchor-y="849.271971" data-pad-center="108,849.271971" data-gpio="24" data-source-cell="G28" data-source-value="MIC_SD">
+      <rect id="pinout-gp24-gpio-pill" x="-50.6" y="865.321971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp24-gpio-text" class="pinout-label" x="-21.8" y="877.321971" fill="#222628" stroke="none">GP24</text>
+      <rect id="pinout-gp24-function-pill" x="-209.6" y="865.321971" width="144" height="24" rx="12.0" fill="#6FAEF2" stroke="none" />
+      <text id="pinout-gp24-function-text" class="pinout-label" x="-137.6" y="877.321971" fill="#222628" stroke="none">MIC SD</text>
+    </g>
+    <g id="pinout-right-0" data-anchor-x="890" data-anchor-y="63.871971" data-pad-center="890,63.871971" data-board-pin="GND">
+      <rect id="pinout-right-0-function-pill" x="1005.6" y="51.871971" width="144" height="24" rx="12.0" fill="#505457" stroke="none" />
+      <text id="pinout-right-0-function-text" class="pinout-label" x="1077.6" y="63.871971" fill="#FFFFFF" stroke="none">GND</text>
+    </g>
+    <g id="pinout-right-1" data-anchor-x="832" data-anchor-y="63.871971" data-pad-center="832,63.871971" data-board-pin="GND">
+      <rect id="pinout-right-1-function-pill" x="1005.6" y="79.921971" width="144" height="24" rx="12.0" fill="#505457" stroke="none" />
+      <text id="pinout-right-1-function-text" class="pinout-label" x="1077.6" y="91.921971" fill="#FFFFFF" stroke="none">GND</text>
+    </g>
+    <g id="pinout-right-2" data-anchor-x="890" data-anchor-y="119.971971" data-pad-center="890,119.971971" data-board-pin="GND">
+      <rect id="pinout-right-2-function-pill" x="1005.6" y="107.971971" width="144" height="24" rx="12.0" fill="#505457" stroke="none" />
+      <text id="pinout-right-2-function-text" class="pinout-label" x="1077.6" y="119.971971" fill="#FFFFFF" stroke="none">GND</text>
+    </g>
+    <g id="pinout-right-3" data-anchor-x="832" data-anchor-y="119.971971" data-pad-center="832,119.971971" data-board-pin="EN">
+      <rect id="pinout-right-3-function-pill" x="1005.6" y="136.021971" width="144" height="24" rx="12.0" fill="#FFB45C" stroke="none" />
+      <text id="pinout-right-3-function-text" class="pinout-label" x="1077.6" y="148.021971" fill="#222628" stroke="none">EN</text>
+    </g>
+    <g id="pinout-right-4" data-anchor-x="890" data-anchor-y="176.071971" data-pad-center="890,176.071971" data-board-pin="3V3">
+      <rect id="pinout-right-4-function-pill" x="1005.6" y="164.071971" width="144" height="24" rx="12.0" fill="#FA6A62" stroke="none" />
+      <text id="pinout-right-4-function-text" class="pinout-label" x="1077.6" y="176.071971" fill="#222628" stroke="none">+3V3 (OUTPUT)</text>
+    </g>
+    <g id="pinout-right-5" data-anchor-x="832" data-anchor-y="176.071971" data-pad-center="832,176.071971" data-board-pin="3V3">
+      <rect id="pinout-right-5-function-pill" x="1005.6" y="192.121971" width="144" height="24" rx="12.0" fill="#FA6A62" stroke="none" />
+      <text id="pinout-right-5-function-text" class="pinout-label" x="1077.6" y="204.121971" fill="#222628" stroke="none">+3V3 (OUTPUT)</text>
+    </g>
+    <g id="pinout-right-6" data-anchor-x="890" data-anchor-y="232.171971" data-pad-center="890,232.171971" data-board-pin="RUN">
+      <rect id="pinout-right-6-function-pill" x="1005.6" y="220.171971" width="144" height="24" rx="12.0" fill="#FFB45C" stroke="none" />
+      <text id="pinout-right-6-function-text" class="pinout-label" x="1077.6" y="232.171971" fill="#222628" stroke="none">RESET</text>
+    </g>
+    <g id="pinout-gp45" data-anchor-x="832" data-anchor-y="288.271971" data-pad-center="832,288.271971" data-gpio="45" data-source-cell="G49" data-source-value="SY2">
+      <rect id="pinout-gp45-gpio-pill" x="933" y="304.321971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp45-gpio-text" class="pinout-label" x="961.8" y="316.321971" fill="#222628" stroke="none">GP45</text>
+      <rect id="pinout-gp45-function-pill" x="1005.6" y="304.321971" width="144" height="24" rx="12.0" fill="#218A5C" stroke="none" />
+      <text id="pinout-gp45-function-text" class="pinout-label" x="1077.6" y="316.321971" fill="#FFFFFF" stroke="none">STICK Y2</text>
+    </g>
+    <g id="pinout-gp44" data-anchor-x="890" data-anchor-y="344.371971" data-pad-center="890,344.371971" data-gpio="44" data-source-cell="G48" data-source-value="SX2">
+      <rect id="pinout-gp44-gpio-pill" x="933" y="332.371971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp44-gpio-text" class="pinout-label" x="961.8" y="344.371971" fill="#222628" stroke="none">GP44</text>
+      <rect id="pinout-gp44-function-pill" x="1005.6" y="332.371971" width="144" height="24" rx="12.0" fill="#218A5C" stroke="none" />
+      <text id="pinout-gp44-function-text" class="pinout-label" x="1077.6" y="344.371971" fill="#FFFFFF" stroke="none">STICK X2</text>
+    </g>
+    <g id="pinout-gp43" data-anchor-x="832" data-anchor-y="344.371971" data-pad-center="832,344.371971" data-gpio="43" data-source-cell="G47" data-source-value="SX">
+      <rect id="pinout-gp43-gpio-pill" x="933" y="360.421971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp43-gpio-text" class="pinout-label" x="961.8" y="372.421971" fill="#222628" stroke="none">GP43</text>
+      <rect id="pinout-gp43-function-pill" x="1005.6" y="360.421971" width="144" height="24" rx="12.0" fill="#218A5C" stroke="none" />
+      <text id="pinout-gp43-function-text" class="pinout-label" x="1077.6" y="372.421971" fill="#FFFFFF" stroke="none">STICK X</text>
+    </g>
+    <g id="pinout-gp42" data-anchor-x="890" data-anchor-y="400.471971" data-pad-center="890,400.471971" data-gpio="42" data-source-cell="G46" data-source-value="SY">
+      <rect id="pinout-gp42-gpio-pill" x="933" y="388.471971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp42-gpio-text" class="pinout-label" x="961.8" y="400.471971" fill="#222628" stroke="none">GP42</text>
+      <rect id="pinout-gp42-function-pill" x="1005.6" y="388.471971" width="144" height="24" rx="12.0" fill="#218A5C" stroke="none" />
+      <text id="pinout-gp42-function-text" class="pinout-label" x="1077.6" y="400.471971" fill="#FFFFFF" stroke="none">STICK Y</text>
+    </g>
+    <g id="pinout-gp41" data-anchor-x="832" data-anchor-y="400.471971" data-pad-center="832,400.471971" data-gpio="41" data-source-cell="G45" data-source-value="TR">
+      <rect id="pinout-gp41-gpio-pill" x="933" y="416.521971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp41-gpio-text" class="pinout-label" x="961.8" y="428.521971" fill="#222628" stroke="none">GP41</text>
+      <rect id="pinout-gp41-function-pill" x="1005.6" y="416.521971" width="144" height="24" rx="12.0" fill="#218A5C" stroke="none" />
+      <text id="pinout-gp41-function-text" class="pinout-label" x="1077.6" y="428.521971" fill="#FFFFFF" stroke="none">TRIGGER R</text>
+    </g>
+    <g id="pinout-gp40" data-anchor-x="890" data-anchor-y="456.571971" data-pad-center="890,456.571971" data-gpio="40" data-source-cell="G44" data-source-value="TL">
+      <rect id="pinout-gp40-gpio-pill" x="933" y="444.571971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp40-gpio-text" class="pinout-label" x="961.8" y="456.571971" fill="#222628" stroke="none">GP40</text>
+      <rect id="pinout-gp40-function-pill" x="1005.6" y="444.571971" width="144" height="24" rx="12.0" fill="#218A5C" stroke="none" />
+      <text id="pinout-gp40-function-text" class="pinout-label" x="1077.6" y="456.571971" fill="#FFFFFF" stroke="none">TRIGGER L</text>
+    </g>
+    <g id="pinout-gp34" data-anchor-x="890" data-anchor-y="624.871971" data-pad-center="890,624.871971" data-gpio="34" data-source-cell="G38" data-source-value="INPUT_ACT">
+      <rect id="pinout-gp34-gpio-pill" x="933" y="612.871971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp34-gpio-text" class="pinout-label" x="961.8" y="624.871971" fill="#222628" stroke="none">GP34</text>
+      <rect id="pinout-gp34-function-pill" x="1005.6" y="612.871971" width="144" height="24" rx="12.0" fill="#FFB45C" stroke="none" />
+      <text id="pinout-gp34-function-text" class="pinout-label" x="1077.6" y="624.871971" fill="#222628" stroke="none">INPUT ACT</text>
+    </g>
+    <g id="pinout-gp33" data-anchor-x="832" data-anchor-y="624.871971" data-pad-center="832,624.871971" data-gpio="33" data-source-cell="G37" data-source-value="TURBO">
+      <rect id="pinout-gp33-gpio-pill" x="933" y="640.921971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp33-gpio-text" class="pinout-label" x="961.8" y="652.921971" fill="#222628" stroke="none">GP33</text>
+      <rect id="pinout-gp33-function-pill" x="1005.6" y="640.921971" width="144" height="24" rx="12.0" fill="#FFB45C" stroke="none" />
+      <text id="pinout-gp33-function-text" class="pinout-label" x="1077.6" y="652.921971" fill="#222628" stroke="none">TURBO</text>
+    </g>
+    <g id="pinout-gp32" data-anchor-x="890" data-anchor-y="680.971971" data-pad-center="890,680.971971" data-gpio="32" data-source-cell="G36" data-source-value="PAGE">
+      <rect id="pinout-gp32-gpio-pill" x="933" y="668.971971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp32-gpio-text" class="pinout-label" x="961.8" y="680.971971" fill="#222628" stroke="none">GP32</text>
+      <rect id="pinout-gp32-function-pill" x="1005.6" y="668.971971" width="144" height="24" rx="12.0" fill="#FFB45C" stroke="none" />
+      <text id="pinout-gp32-function-text" class="pinout-label" x="1077.6" y="680.971971" fill="#222628" stroke="none">VMU PAGE</text>
+    </g>
+    <g id="pinout-gp31" data-anchor-x="832" data-anchor-y="680.971971" data-pad-center="832,680.971971" data-gpio="31" data-source-cell="G35" data-source-value="I2C_RTC_SCL">
+      <rect id="pinout-gp31-gpio-pill" x="933" y="697.021971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp31-gpio-text" class="pinout-label" x="961.8" y="709.021971" fill="#222628" stroke="none">GP31</text>
+      <rect id="pinout-gp31-function-pill" x="1005.6" y="697.021971" width="144" height="24" rx="12.0" fill="#7DD6F5" stroke="none" />
+      <text id="pinout-gp31-function-text" class="pinout-label" x="1077.6" y="709.021971" fill="#222628" stroke="none">I2C SCL</text>
+    </g>
+    <g id="pinout-gp30" data-anchor-x="890" data-anchor-y="737.071971" data-pad-center="890,737.071971" data-gpio="30" data-source-cell="G34" data-source-value="I2C_RTC_SDA">
+      <rect id="pinout-gp30-gpio-pill" x="933" y="725.071971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp30-gpio-text" class="pinout-label" x="961.8" y="737.071971" fill="#222628" stroke="none">GP30</text>
+      <rect id="pinout-gp30-function-pill" x="1005.6" y="725.071971" width="144" height="24" rx="12.0" fill="#7DD6F5" stroke="none" />
+      <text id="pinout-gp30-function-text" class="pinout-label" x="1077.6" y="737.071971" fill="#222628" stroke="none">I2C SDA</text>
+    </g>
+    <g id="pinout-gp28" data-anchor-x="890" data-anchor-y="793.171971" data-pad-center="890,793.171971" data-gpio="28" data-source-cell="G32" data-source-value="BUZZER">
+      <rect id="pinout-gp28-gpio-pill" x="933" y="781.171971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp28-gpio-text" class="pinout-label" x="961.8" y="793.171971" fill="#222628" stroke="none">GP28</text>
+      <rect id="pinout-gp28-function-pill" x="1005.6" y="781.171971" width="144" height="24" rx="12.0" fill="#FBD93F" stroke="none" />
+      <text id="pinout-gp28-function-text" class="pinout-label" x="1077.6" y="793.171971" fill="#222628" stroke="none">BUZZER</text>
+    </g>
+    <g id="pinout-gp26" data-anchor-x="890" data-anchor-y="849.271971" data-pad-center="890,849.271971" data-gpio="26" data-source-cell="G30" data-source-value="RUMBLE">
+      <rect id="pinout-gp26-gpio-pill" x="933" y="837.271971" width="57.6" height="24" rx="12.0" fill="#ECECEC" stroke="none" />
+      <text id="pinout-gp26-gpio-text" class="pinout-label" x="961.8" y="849.271971" fill="#222628" stroke="none">GP26</text>
+      <rect id="pinout-gp26-function-pill" x="1005.6" y="837.271971" width="144" height="24" rx="12.0" fill="#FBD93F" stroke="none" />
+      <text id="pinout-gp26-function-text" class="pinout-label" x="1077.6" y="849.271971" fill="#222628" stroke="none">RUMBLE</text>
+    </g>
+  </g>
+</svg>

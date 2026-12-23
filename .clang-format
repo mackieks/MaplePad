@@ -1,0 +1,27 @@
+BasedOnStyle: Microsoft
+IndentWidth: 2
+ColumnLimit: 0
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterFunction: true
+  AfterStruct: false
+  AfterUnion: false
+  AfterEnum: false
+  AfterControlStatement: Never
+  BeforeElse: false
+  BeforeWhile: false
+InsertBraces: true
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+SortIncludes: false
+ReflowComments: false
+SeparateDefinitionBlocks: Always
+BinPackArguments: false
+BinPackLongBracedList: false
+KeepEmptyLinesAtTheStartOfBlocks: false
+IndentExternBlock: NoIndent
+
+AlignTrailingComments:
+  Kind: Always
+  OverEmptyLines: 0

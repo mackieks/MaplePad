@@ -1,0 +1,4 @@
+# VitePress cache and build output, and the site's packages
+/.vitepress/cache/
+/.vitepress/dist/
+/node_modules/

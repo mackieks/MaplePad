@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="274" viewBox="20 42 430 274" role="img" aria-label="Square gate in Clamp and Scale modes">
+<title>Square gate in Clamp and Scale modes</title>
+<desc>Two panels sharing one scale, each showing the square gate against a dashed circle of full stick deflection. Clamp shrinks the square to fit inside the circle and shades the travel outside it; Scale keeps the square full size, with arrows from the circle to where a fully deflected stick is rescaled to.</desc>
+<defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+  <path d="M0,0 L8,4 L0,8 z" fill="#9FE1CB"/></marker></defs>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .caption { font-size: 12px; font-weight: 500; fill: #F1EFE8; }
+  .label { font-size: 12px; font-weight: 400; fill: #C2C0B6; }
+  .axis  { stroke: #6B6A65; stroke-width: 0.5; }
+  .hair  { fill: none; stroke: #B4B2A9; stroke-width: 0.75; stroke-dasharray: 4 4; opacity: 0.75; }
+  .gate  { fill: #F5C4B3; fill-opacity: 0.14; stroke: #F5C4B3; stroke-width: 1.5; stroke-linejoin: round; }
+  .dead  { fill: #F5C4B3; fill-opacity: 0.30; stroke: none; }
+  .arrow { stroke: #9FE1CB; stroke-width: 1.3; fill: none; }
+</style>
+
+<g transform="translate(0,-10)">
+<line class="axis" x1="44.0" y1="150" x2="216.0" y2="150"/>
+<line class="axis" x1="130" y1="64.0" x2="130" y2="236.0"/>
+<path class="dead" fill-rule="evenodd" d="M192.0,150.0 L192.0,147.8 L191.8,145.7 L191.7,143.5 L191.4,141.4 L191.1,139.2 L190.6,137.1 L190.2,135.0 L189.6,132.9 L189.0,130.8 L188.3,128.8 L187.5,126.8 L186.6,124.8 L185.7,122.8 L184.7,120.9 L183.7,119.0 L182.6,117.1 L181.4,115.3 L180.2,113.6 L178.9,111.8 L177.5,110.1 L176.1,108.5 L174.6,106.9 L173.1,105.4 L171.5,103.9 L169.9,102.5 L168.2,101.1 L166.4,99.8 L164.7,98.6 L162.9,97.4 L161.0,96.3 L159.1,95.3 L157.2,94.3 L155.2,93.4 L153.2,92.5 L151.2,91.7 L149.2,91.0 L147.1,90.4 L145.0,89.8 L142.9,89.4 L140.8,88.9 L138.6,88.6 L136.5,88.3 L134.3,88.2 L132.2,88.0 L130.0,88.0 L127.8,88.0 L125.7,88.2 L123.5,88.3 L121.4,88.6 L119.2,88.9 L117.1,89.4 L115.0,89.8 L112.9,90.4 L110.8,91.0 L108.8,91.7 L106.8,92.5 L104.8,93.4 L102.8,94.3 L100.9,95.3 L99.0,96.3 L97.1,97.4 L95.3,98.6 L93.6,99.8 L91.8,101.1 L90.1,102.5 L88.5,103.9 L86.9,105.4 L85.4,106.9 L83.9,108.5 L82.5,110.1 L81.1,111.8 L79.8,113.6 L78.6,115.3 L77.4,117.1 L76.3,119.0 L75.3,120.9 L74.3,122.8 L73.4,124.8 L72.5,126.8 L71.7,128.8 L71.0,130.8 L70.4,132.9 L69.8,135.0 L69.4,137.1 L68.9,139.2 L68.6,141.4 L68.3,143.5 L68.2,145.7 L68.0,147.8 L68.0,150.0 L68.0,152.2 L68.2,154.3 L68.3,156.5 L68.6,158.6 L68.9,160.8 L69.4,162.9 L69.8,165.0 L70.4,167.1 L71.0,169.2 L71.7,171.2 L72.5,173.2 L73.4,175.2 L74.3,177.2 L75.3,179.1 L76.3,181.0 L77.4,182.9 L78.6,184.7 L79.8,186.4 L81.1,188.2 L82.5,189.9 L83.9,191.5 L85.4,193.1 L86.9,194.6 L88.5,196.1 L90.1,197.5 L91.8,198.9 L93.6,200.2 L95.3,201.4 L97.1,202.6 L99.0,203.7 L100.9,204.7 L102.8,205.7 L104.8,206.6 L106.8,207.5 L108.8,208.3 L110.8,209.0 L112.9,209.6 L115.0,210.2 L117.1,210.6 L119.2,211.1 L121.4,211.4 L123.5,211.7 L125.7,211.8 L127.8,212.0 L130.0,212.0 L132.2,212.0 L134.3,211.8 L136.5,211.7 L138.6,211.4 L140.8,211.1 L142.9,210.6 L145.0,210.2 L147.1,209.6 L149.2,209.0 L151.2,208.3 L153.2,207.5 L155.2,206.6 L157.2,205.7 L159.1,204.7 L161.0,203.7 L162.9,202.6 L164.7,201.4 L166.4,200.2 L168.2,198.9 L169.9,197.5 L171.5,196.1 L173.1,194.6 L174.6,193.1 L176.1,191.5 L177.5,189.9 L178.9,188.2 L180.2,186.4 L181.4,184.7 L182.6,182.9 L183.7,181.0 L184.7,179.1 L185.7,177.2 L186.6,175.2 L187.5,173.2 L188.3,171.2 L189.0,169.2 L189.6,167.1 L190.2,165.0 L190.6,162.9 L191.1,160.8 L191.4,158.6 L191.7,156.5 L191.8,154.3 L192.0,152.2 Z M173.8,150.0 L173.8,106.2 L130.0,106.2 L86.2,106.2 L86.2,150.0 L86.2,193.8 L130.0,193.8 L173.8,193.8 Z"/>
+<circle class="hair" cx="130" cy="150" r="62"/>
+<polygon class="gate" points="173.8,150.0 173.8,106.2 130.0,106.2 86.2,106.2 86.2,150.0 86.2,193.8 130.0,193.8 173.8,193.8"/>
+<text class="caption" x="130" y="264" text-anchor="middle">Clamp</text>
+<g transform="translate(210,0)">
+<line class="axis" x1="44.0" y1="150" x2="216.0" y2="150"/>
+<line class="axis" x1="130" y1="64.0" x2="130" y2="236.0"/>
+<circle class="hair" cx="130" cy="150" r="62"/>
+<polygon class="gate" points="192.0,150.0 192.0,88.0 130.0,88.0 68.0,88.0 68.0,150.0 68.0,212.0 130.0,212.0 192.0,212.0"/>
+<line class="arrow" marker-end="url(#ah)" x1="187.3" y1="126.3" x2="192.0" y2="124.3"/>
+<line class="arrow" marker-end="url(#ah)" x1="173.8" y1="106.2" x2="192.0" y2="88.0"/>
+<line class="arrow" marker-end="url(#ah)" x1="153.7" y1="92.7" x2="155.7" y2="88.0"/>
+<line class="arrow" marker-end="url(#ah)" x1="106.3" y1="92.7" x2="104.3" y2="88.0"/>
+<line class="arrow" marker-end="url(#ah)" x1="86.2" y1="106.2" x2="68.0" y2="88.0"/>
+<line class="arrow" marker-end="url(#ah)" x1="72.7" y1="126.3" x2="68.0" y2="124.3"/>
+<line class="arrow" marker-end="url(#ah)" x1="72.7" y1="173.7" x2="68.0" y2="175.7"/>
+<line class="arrow" marker-end="url(#ah)" x1="86.2" y1="193.8" x2="68.0" y2="212.0"/>
+<line class="arrow" marker-end="url(#ah)" x1="106.3" y1="207.3" x2="104.3" y2="212.0"/>
+<line class="arrow" marker-end="url(#ah)" x1="153.7" y1="207.3" x2="155.7" y2="212.0"/>
+<line class="arrow" marker-end="url(#ah)" x1="173.8" y1="193.8" x2="192.0" y2="212.0"/>
+<line class="arrow" marker-end="url(#ah)" x1="187.3" y1="173.7" x2="192.0" y2="175.7"/>
+<text class="caption" x="130" y="264" text-anchor="middle">Scale</text>
+</g>
+</g>
+<line class="hair" x1="49" y1="296" x2="63" y2="296"/>
+<text class="label" x="69" y="300">Full deflection</text>
+<line class="gate" x1="159" y1="296" x2="173" y2="296"/>
+<text class="label" x="179" y="300">Gate</text>
+<rect class="dead" x="220" y="290" width="14" height="13"/>
+<text class="label" x="240" y="300">Clamped region</text>
+<line class="arrow" marker-end="url(#ah)" x1="342" y1="296" x2="356" y2="296"/>
+<text class="label" x="362" y="300">Rescaled to</text>
+</svg>

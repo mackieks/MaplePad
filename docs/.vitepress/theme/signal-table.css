@@ -1,0 +1,38 @@
+/* tabbed signal tables: OledTable.vue and AnalogTable.vue */
+.signal-table {
+  max-width: 460px;
+  margin: 16px 0 32px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+}
+.signal-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 8px;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+.signal-tabs button {
+  padding: 8px 12px;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+  transition: color 0.2s, border-color 0.2s;
+}
+.signal-tabs button:hover { color: var(--vp-c-text-1); }
+.signal-tabs button[aria-selected='true'] {
+  color: var(--vp-c-text-1);
+  border-bottom-color: var(--vp-c-brand-1);
+}
+.signal-table table {
+  display: table;
+  width: calc(100% - 32px);
+  margin: 16px;
+  font-size: 14px;
+}
+.signal-table th, .signal-table td {
+  padding: 4px 8px;
+  text-align: left;
+}
+.signal-table td { font-family: var(--vp-font-family-mono); }
