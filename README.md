@@ -4,7 +4,7 @@
 
 MaplePad is an all-in-one, open source Dreamcast controller and peripheral emulator. Version 2.0 has been rewritten from the ground up with tons of new features and perfect game compatibility. (The old version is archived in the `v1.5` branch.)
 
-MaplePad can emulate five types of Dreamcast controller, with 8 built-in 241-block virtual VMUs, rumble and microphone support, a color OLED VMU screen, and perfect compatibility with all Dreamcast games including Windows CE titles and homebrew.
+MaplePad can emulate five types of Dreamcast controller, with 8 built-in 241-block virtual VMUs, rumble and microphone support, a color OLED VMU screen with dozens of beautiful animated color palettes, and perfect compatibility with all Dreamcast games including Windows CE titles and homebrew.
 
 It runs on both RP2040 and RP2350 and is great for custom Dreamcast controllers and fightsticks, as well as Dreamcast portables.
 
