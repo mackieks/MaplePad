@@ -10,6 +10,8 @@ It can emulate five types of Dreamcast controller, with 8 built-in 241-block vir
 
 MaplePad runs on both RP2040 and RP2350 and is great for custom Dreamcast controllers and fightsticks, as well as Dreamcast portables.
 
+Please check out the repository on [**GitHub**](https://github.com/mackieks/MaplePad)!
+
 <img src="/images/demo.png" style="border-width:0" width="700">
 
 ## Features
