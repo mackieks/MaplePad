@@ -10,7 +10,9 @@ It runs on both RP2040 and RP2350 and is great for custom Dreamcast controllers 
 
 Full documentation on [**https://maplep.ad**](https://maplep.ad)!
 
-<img src="images/demo.png" style="border-width:0" width="700">
+<img src="./images/demo.png" style="border-width:0" width="700">
+
+<img src="images/palette6.gif" alt="Palettes" width="288"> <img src="images/stick-test.gif" alt="Stick test" width="288">
 
 ## Features
 
