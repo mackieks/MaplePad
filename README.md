@@ -1,12 +1,14 @@
 # MaplePad🍁<br/>
 
-<img src="images/maplepad_logo_shadow.png" alt="MaplePad menu" style="float: right; position: relative; z-index: 1; width: 300px; max-width: 50%; margin: 0 0 0 0;">
+<img src="images/maplepad_logo_shadow.png" alt="MaplePad menu" align="right" width="300px">
 
 MaplePad is an all-in-one, open source Dreamcast controller and peripheral emulator. Version 2.0 has been rewritten from the ground up with tons of new features and perfect game compatibility. (The old version is archived in the `v1.5` branch.)
 
 MaplePad can emulate five types of Dreamcast controller, with 8 built-in 241-block virtual VMUs, rumble and microphone support, a color OLED VMU screen, and perfect compatibility with all Dreamcast games including Windows CE titles and homebrew.
 
 It runs on both RP2040 and RP2350 and is great for custom Dreamcast controllers and fightsticks, as well as Dreamcast portables.
+
+Full documentation on [**https://maplep.ad**](https://maplep.ad)!
 
 <img src="images/demo.png" style="border-width:0" width="700">
 
@@ -65,6 +67,10 @@ Things MaplePad **can't** do yet
 - VMU connected to Dreamcast *sans* controller (retail software limitation)
 - Standalone VMU emulation
 - SD card for VMU saves *(never)*
+
+## Usage
+
+Please visit [**https://maplep.ad**](https://maplep.ad) for a complete user guide, including recommended RP2xxx boards, wiring, flashing, and more.
 
 ## License
 
