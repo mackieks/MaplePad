@@ -20,6 +20,6 @@ You can also design your own custom PCB to run MaplePad.
   - [Clock and Buzzer](/hardware/rtc)
   - [Turbo](/hardware/turbo)
   - [Page Button](/hardware/page)
-  - [Input Activity](/hardware/input)
+  - [Autoreset](/hardware/input)
 
 </div>
