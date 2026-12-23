@@ -1,6 +1,6 @@
 # Rumble
 
-MaplePad supports both weighted brushed DC motors for rumble. In industry, these are called **ERM (Eccentric Rotating Mass) actuators**. 
+MaplePad supports weighted brushed DC motors for rumble. These are also known as **ERM (Eccentric Rotating Mass) actuators**. 
 
 PWM is used with an external drive FET to achieve the full range of rumble intensity the Maple specification requires.
 
